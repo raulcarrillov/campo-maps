@@ -1,0 +1,5134 @@
+{
+ "generado": "2026-12-19T22:21:48",
+ "capas": [
+  {
+   "id": "agua_20260826_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20260826_agua_s1.geojson",
+   "fecha": "2026-08-26",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 557.9,
+   "sensor": "s1",
+   "lectura_concepcion_m": 2.03,
+   "area_agua_km2": 200.02,
+   "area_conectada_km2": 165.45,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20260826_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -13.9
+  },
+  {
+   "id": "agua_20260919_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20260919_agua_s1.geojson",
+   "fecha": "2026-09-19",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 550.1,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.66,
+   "area_agua_km2": 190.82,
+   "area_conectada_km2": 166.83,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20260919_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -12.4
+  },
+  {
+   "id": "agua_20260924_s2",
+   "tipo": "geojson",
+   "archivo": "agua/20260924_agua_s2.geojson",
+   "fecha": "2026-09-24",
+   "fuente": "Copernicus Sentinel-2 L2A (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 47.7,
+   "sensor": "s2",
+   "lectura_concepcion_m": 1.64,
+   "area_agua_km2": 28.17,
+   "area_conectada_km2": 26.54,
+   "cobertura_pct": 60.8,
+   "eje_rio_visto_pct": 15.4,
+   "cobertura_archivo": "agua/20260924_cobertura_s2.geojson",
+   "orbita": 24,
+   "umbral_db": null
+  },
+  {
+   "id": "agua_20261001_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261001_agua_s1.geojson",
+   "fecha": "2026-10-01",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 540.6,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.6,
+   "area_agua_km2": 192.19,
+   "area_conectada_km2": 173.09,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261001_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -13.0
+  },
+  {
+   "id": "agua_20261008_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261008_agua_s1.geojson",
+   "fecha": "2026-10-08",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 767.0,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.97,
+   "area_agua_km2": 212.61,
+   "area_conectada_km2": 30.66,
+   "cobertura_pct": 64.0,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261008_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -14.2
+  },
+  {
+   "id": "agua_20261013_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261013_agua_s1.geojson",
+   "fecha": "2026-10-13",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 495.6,
+   "sensor": "s1",
+   "lectura_concepcion_m": 2.65,
+   "area_agua_km2": 191.77,
+   "area_conectada_km2": 167.1,
+   "cobertura_pct": 66.5,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261013_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -13.9
+  },
+  {
+   "id": "agua_20261020_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261020_agua_s1.geojson",
+   "fecha": "2026-10-20",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 723.9,
+   "sensor": "s1",
+   "lectura_concepcion_m": 2.86,
+   "area_agua_km2": 188.93,
+   "area_conectada_km2": 30.6,
+   "cobertura_pct": 64.1,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261020_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -15.1
+  },
+  {
+   "id": "agua_20261025_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261025_agua_s1.geojson",
+   "fecha": "2026-10-25",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 774.1,
+   "sensor": "s1",
+   "lectura_concepcion_m": 2.7,
+   "area_agua_km2": 248.88,
+   "area_conectada_km2": 184.57,
+   "cobertura_pct": 66.6,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261025_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -12.0
+  },
+  {
+   "id": "agua_20261101_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261101_agua_s1.geojson",
+   "fecha": "2026-11-01",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 329.7,
+   "sensor": "s1",
+   "lectura_concepcion_m": 2.08,
+   "area_agua_km2": 93.48,
+   "area_conectada_km2": 30.63,
+   "cobertura_pct": 64.1,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261101_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -14.9
+  },
+  {
+   "id": "agua_20261106_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261106_agua_s1.geojson",
+   "fecha": "2026-11-06",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 456.4,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.94,
+   "area_agua_km2": 181.83,
+   "area_conectada_km2": 165.16,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261106_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -14.4
+  },
+  {
+   "id": "agua_20261113_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261113_agua_s1.geojson",
+   "fecha": "2026-11-13",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 159.1,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.66,
+   "area_agua_km2": 45.77,
+   "area_conectada_km2": 29.95,
+   "cobertura_pct": 64.1,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261113_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -14.5
+  },
+  {
+   "id": "agua_20261118_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261118_agua_s1.geojson",
+   "fecha": "2026-11-18",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 1010.6,
+   "sensor": "s1",
+   "lectura_concepcion_m": 1.64,
+   "area_agua_km2": 247.63,
+   "area_conectada_km2": 130.13,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261118_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -12.0
+  },
+  {
+   "id": "agua_20261125_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261125_agua_s1.geojson",
+   "fecha": "2026-11-25",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 281.7,
+   "sensor": "s1",
+   "lectura_concepcion_m": 3.9,
+   "area_agua_km2": 58.19,
+   "area_conectada_km2": 31.52,
+   "cobertura_pct": 64.1,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261125_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -14.0
+  },
+  {
+   "id": "agua_20261130_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261130_agua_s1.geojson",
+   "fecha": "2026-11-30",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 1793.8,
+   "sensor": "s1",
+   "lectura_concepcion_m": 5.9,
+   "area_agua_km2": 427.11,
+   "area_conectada_km2": 350.93,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261130_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -13.5
+  },
+  {
+   "id": "agua_20261201_s2",
+   "tipo": "geojson",
+   "archivo": "agua/20261201_agua_s2.geojson",
+   "fecha": "2026-12-01",
+   "fuente": "Copernicus Sentinel-2 L2A (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 519.4,
+   "sensor": "s2",
+   "lectura_concepcion_m": 6.14,
+   "area_agua_km2": 170.38,
+   "area_conectada_km2": 132.84,
+   "cobertura_pct": 46.2,
+   "eje_rio_visto_pct": 55.5,
+   "cobertura_archivo": "agua/20261201_cobertura_s2.geojson",
+   "orbita": 67,
+   "umbral_db": null
+  },
+  {
+   "id": "agua_20261207_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261207_agua_s1.geojson",
+   "fecha": "2026-12-07",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 742.2,
+   "sensor": "s1",
+   "lectura_concepcion_m": 6.92,
+   "area_agua_km2": 144.09,
+   "area_conectada_km2": 71.85,
+   "cobertura_pct": 64.0,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261207_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -14.0
+  },
+  {
+   "id": "agua_20261212_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261212_agua_s1.geojson",
+   "fecha": "2026-12-12",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 2969.9,
+   "sensor": "s1",
+   "lectura_concepcion_m": 7.42,
+   "area_agua_km2": 749.92,
+   "area_conectada_km2": 568.28,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261212_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -12.3
+  },
+  {
+   "id": "agua_20261213_s2",
+   "tipo": "geojson",
+   "archivo": "agua/20261213_agua_s2.geojson",
+   "fecha": "2026-12-13",
+   "fuente": "Copernicus Sentinel-2 L2A (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 216.8,
+   "sensor": "s2",
+   "lectura_concepcion_m": 7.54,
+   "area_agua_km2": 58.67,
+   "area_conectada_km2": 22.67,
+   "cobertura_pct": 57.1,
+   "eje_rio_visto_pct": 9.2,
+   "cobertura_archivo": "agua/20261213_cobertura_s2.geojson",
+   "orbita": 24,
+   "umbral_db": null
+  },
+  {
+   "id": "agua_20261218_s2",
+   "tipo": "geojson",
+   "archivo": "agua/20261218_agua_s2.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "Copernicus Sentinel-2 L2A (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 763.5,
+   "sensor": "s2",
+   "lectura_concepcion_m": 8.47,
+   "area_agua_km2": 300.46,
+   "area_conectada_km2": 207.77,
+   "cobertura_pct": 50.4,
+   "eje_rio_visto_pct": 46.2,
+   "cobertura_archivo": "agua/20261218_cobertura_s2.geojson",
+   "orbita": 67,
+   "umbral_db": null
+  },
+  {
+   "id": "agua_20261219_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261219_agua_s1.geojson",
+   "fecha": "2026-12-19",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 1368.6,
+   "sensor": "s1",
+   "lectura_concepcion_m": 8.68,
+   "area_agua_km2": 292.15,
+   "area_conectada_km2": 110.64,
+   "cobertura_pct": 64.1,
+   "eje_rio_visto_pct": 17.5,
+   "cobertura_archivo": "agua/20261219_cobertura_s1.geojson",
+   "orbita": 68,
+   "umbral_db": -12.7
+  },
+  {
+   "id": "agua_mosaico_s1",
+   "tipo": "geojson",
+   "archivo": "agua/mosaico_s1.geojson",
+   "fecha": "2026-12-19",
+   "mosaico": true,
+   "fechas": [
+    "2026-12-19",
+    "2026-12-12"
+   ],
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "peso_kb": 3306.9,
+   "sensor": "s1",
+   "lectura_concepcion_m": 8.68,
+   "cobertura_archivo": "agua/mosaico_s1_partes.geojson",
+   "regla": "para cada lugar, la pasada de radar mas reciente que lo vio (hasta 13 dias antes de la ultima)"
+  },
+  {
+   "id": "escenario_actual",
+   "tipo": "imagen",
+   "archivo": "escenarios/escenario_actual.png",
+   "fecha": "2026-12-19",
+   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
+   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 14.0,
+   "lectura_m": 8.47,
+   "cota_agua_km0_m": 70.15,
+   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "escenario_mas050",
+   "tipo": "imagen",
+   "archivo": "escenarios/escenario_mas050.png",
+   "fecha": "2026-12-19",
+   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
+   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 14.5,
+   "lectura_m": 8.97,
+   "cota_agua_km0_m": 70.65,
+   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "escenario_mas100",
+   "tipo": "imagen",
+   "archivo": "escenarios/escenario_mas100.png",
+   "fecha": "2026-12-19",
+   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
+   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 14.6,
+   "lectura_m": 9.47,
+   "cota_agua_km0_m": 71.15,
+   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "escenario_record",
+   "tipo": "imagen",
+   "archivo": "escenarios/escenario_record.png",
+   "fecha": "2026-12-19",
+   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
+   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 14.2,
+   "lectura_m": 8.66,
+   "cota_agua_km0_m": 70.34,
+   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "escenario_pronostico",
+   "tipo": "imagen",
+   "archivo": "escenarios/escenario_pronostico.png",
+   "fecha": "2026-12-19",
+   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
+   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 14.5,
+   "lectura_m": 8.97,
+   "cota_agua_km0_m": 70.65,
+   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "relieve_90m",
+   "tipo": "imagen",
+   "archivo": "dem/20261219_relieve_90m.jpg",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 581,
+   "res_m": 90,
+   "px": [
+    2349,
+    2204
+   ]
+  },
+  {
+   "id": "alturas_90m",
+   "tipo": "grilla",
+   "archivo": "dem/20261219_alturas_90m.png",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 3248,
+   "res_m": 90,
+   "px": [
+    2349,
+    2204
+   ],
+   "codificacion": "altura_m = (R*256 + G) * escala_altura_m (decimetros, datum del DEM); km_rio = B*2 + km_base; A=0 sin dato",
+   "escala_altura_m": 0.1,
+   "km_base": -100
+  },
+  {
+   "id": "hand_90m",
+   "tipo": "grilla",
+   "archivo": "dem/20261219_hand_90m.png",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -56.02934,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1411,
+   "res_m": 90,
+   "px": [
+    2349,
+    2204
+   ],
+   "codificacion": "gris 8 bits: metros sobre la superficie del rio asociada (0-254); 255 = sin dato o >= 255 m",
+   "superficie": "cota_rio_perfil de rio_km.geojson en el km del canal B de la grilla de alturas"
+  },
+  {
+   "id": "relieve_30m",
+   "tipo": "imagen",
+   "archivo": "dem/20261219_relieve_30m.webp",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -57.160179,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 390,
+   "res_m": 30,
+   "px": [
+    3181,
+    6612
+   ],
+   "cubre": "planicie (HAND < 15 m, + 600 m); transparente fuera: va encima de relieve_90m"
+  },
+  {
+   "id": "alturas_30m",
+   "tipo": "grilla",
+   "archivo": "dem/20261219_alturas_30m.png",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -57.160179,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": true,
+   "peso_kb": 4819,
+   "res_m": 30,
+   "px": [
+    3181,
+    6612
+   ],
+   "codificacion": "altura_m = (R*256 + G) * escala_altura_m (decimetros, datum del DEM); km_rio = B*2 + km_base; A=0 sin dato",
+   "escala_altura_m": 0.1,
+   "km_base": -100,
+   "cubre": "solo la planicie (A=0 fuera): consultar primero esta y, si A=0, la de 90 m"
+  },
+  {
+   "id": "hand_30m",
+   "tipo": "grilla",
+   "archivo": "dem/20261219_hand_30m.png",
+   "fecha": "2026-12-19",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "limites_4326": [
+    -58.09065,
+    -23.771217,
+    -57.160179,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1151,
+   "res_m": 30,
+   "px": [
+    3181,
+    6612
+   ],
+   "codificacion": "gris 8 bits: metros sobre la superficie del rio asociada (0-254); 255 = sin dato, >= 255 m o fuera de la planicie",
+   "cubre": "misma caja y mascara que alturas_30m; si 255, consultar hand_90m"
+  },
+  {
+   "id": "rio_km",
+   "tipo": "geojson",
+   "archivo": "dem/rio_km.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "FABDEM V1-2",
+   "licencia": "CC BY-NC-SA 4.0",
+   "atribucion": "Rio: (c) OpenStreetMap contributors; cotas: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
+   "srs": "EPSG:4326",
+   "movil": true,
+   "peso_kb": 68
+  },
+  {
+   "id": "rgb_20261007_s2",
+   "tipo": "imagen",
+   "archivo": "sentinel2/20261007_rgb_s2.webp",
+   "fecha": "2026-10-07",
+   "fuente": "Copernicus Sentinel-2 L2A, color real (TCI B04-B03-B02)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Imagen: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1548.2,
+   "res_m": 53,
+   "px": [
+    4000,
+    3753
+   ],
+   "cubre_pct": 58.8,
+   "nubes_pct_escenas": [
+    36.4,
+    35.4,
+    24.4,
+    7.5,
+    5.2,
+    4.0,
+    3.0,
+    0.0
+   ],
+   "lectura_concepcion_m": 1.84,
+   "teselas_url": "https://planetarycomputer.microsoft.com/api/data/v1/collections/sentinel-2-l2a/items/{item}/tiles/WebMercatorQuad/{z}/{x}/{y}@1x.webp?assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&color_formula=Gamma%20RGB%201.25%20Saturation%201.1",
+   "teselas": [
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KWQ_20261007T185404",
+     "bbox": [
+      -57.0002,
+      -23.39992,
+      -56.81294,
+      -22.60587
+     ],
+     "nubes": 36.4
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KWR_20261007T185404",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -56.60122,
+      -21.70214
+     ],
+     "nubes": 35.4
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KVQ_20261007T185404",
+     "bbox": [
+      -57.9805,
+      -23.59792,
+      -56.90476,
+      -22.60354
+     ],
+     "nubes": 24.4
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KVR_20261007T185404",
+     "bbox": [
+      -57.97395,
+      -22.69536,
+      -56.90498,
+      -21.7006
+     ],
+     "nubes": 7.5
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KUQ_20261007T185404",
+     "bbox": [
+      -58.95987,
+      -23.59584,
+      -57.8776,
+      -22.59471
+     ],
+     "nubes": 5.2
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KVP_20261007T185404",
+     "bbox": [
+      -57.98738,
+      -24.50067,
+      -57.02616,
+      -23.50693
+     ],
+     "nubes": 4.0
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KUP_20261007T185404",
+     "bbox": [
+      -58.97362,
+      -24.49913,
+      -57.88347,
+      -23.4977
+     ],
+     "nubes": 3.0
+    },
+    {
+     "item": "S2C_MSIL2A_20261007T135701_R067_T21KUR_20261007T185404",
+     "bbox": [
+      -58.9468,
+      -22.69298,
+      -57.87201,
+      -21.69215
+     ],
+     "nubes": 0.0
+    }
+   ],
+   "teselas_res_m": 10
+  },
+  {
+   "id": "rgb_20261113_s2",
+   "tipo": "imagen",
+   "archivo": "sentinel2/20261113_rgb_s2.webp",
+   "fecha": "2026-11-13",
+   "fuente": "Copernicus Sentinel-2 L2A, color real (TCI B04-B03-B02)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Imagen: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1555.4,
+   "res_m": 53,
+   "px": [
+    4000,
+    3753
+   ],
+   "cubre_pct": 61.5,
+   "nubes_pct_escenas": [
+    10.4,
+    4.0,
+    3.7,
+    0.7,
+    0.2,
+    0.0,
+    0.0
+   ],
+   "lectura_concepcion_m": 1.66,
+   "teselas_url": "https://planetarycomputer.microsoft.com/api/data/v1/collections/sentinel-2-l2a/items/{item}/tiles/WebMercatorQuad/{z}/{x}/{y}@1x.webp?assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&color_formula=Gamma%20RGB%201.25%20Saturation%201.1",
+   "teselas": [
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KXR_20261113T170748",
+     "bbox": [
+      -56.03325,
+      -22.69243,
+      -54.95786,
+      -21.69102
+     ],
+     "nubes": 10.4
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KWR_20261113T170748",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -55.93124,
+      -21.70002
+     ],
+     "nubes": 4.0
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KVR_20261113T170748",
+     "bbox": [
+      -57.25252,
+      -22.69536,
+      -56.90498,
+      -21.70315
+     ],
+     "nubes": 3.7
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KWQ_20261113T170748",
+     "bbox": [
+      -57.0002,
+      -23.59835,
+      -55.92406,
+      -22.60294
+     ],
+     "nubes": 0.7
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KVQ_20261113T170748",
+     "bbox": [
+      -57.48762,
+      -23.59833,
+      -56.90434,
+      -22.60558
+     ],
+     "nubes": 0.2
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KWP_20261113T170748",
+     "bbox": [
+      -57.0002,
+      -24.50176,
+      -55.9165,
+      -23.5063
+     ],
+     "nubes": 0.0
+    },
+    {
+     "item": "S2C_MSIL2A_20261113T134731_R024_T21KVP_20261113T170748",
+     "bbox": [
+      -57.72539,
+      -24.50173,
+      -56.90366,
+      -23.50839
+     ],
+     "nubes": 0.0
+    }
+   ],
+   "teselas_res_m": 10
+  },
+  {
+   "id": "rgb_20261201_s2",
+   "tipo": "imagen",
+   "archivo": "sentinel2/20261201_rgb_s2.webp",
+   "fecha": "2026-12-01",
+   "fuente": "Copernicus Sentinel-2 L2A, color real (TCI B04-B03-B02)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Imagen: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1670.7,
+   "res_m": 53,
+   "px": [
+    4000,
+    3753
+   ],
+   "cubre_pct": 59.4,
+   "nubes_pct_escenas": [
+    45.0,
+    44.1,
+    27.0,
+    24.1,
+    19.6,
+    15.6,
+    13.3,
+    0.9
+   ],
+   "lectura_concepcion_m": 6.14,
+   "teselas_url": "https://planetarycomputer.microsoft.com/api/data/v1/collections/sentinel-2-l2a/items/{item}/tiles/WebMercatorQuad/{z}/{x}/{y}@1x.webp?assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&color_formula=Gamma%20RGB%201.25%20Saturation%201.1",
+   "teselas": [
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KUR_20261201T191646",
+     "bbox": [
+      -58.9468,
+      -22.69298,
+      -57.87201,
+      -21.69215
+     ],
+     "nubes": 45.0
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KVP_20261201T191646",
+     "bbox": [
+      -57.98738,
+      -24.50071,
+      -57.01258,
+      -23.50693
+     ],
+     "nubes": 44.1
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KVR_20261201T191646",
+     "bbox": [
+      -57.97395,
+      -22.69536,
+      -56.90498,
+      -21.7006
+     ],
+     "nubes": 27.0
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KUP_20261201T191646",
+     "bbox": [
+      -58.97362,
+      -24.49913,
+      -57.88347,
+      -23.4977
+     ],
+     "nubes": 24.1
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KVQ_20261201T191646",
+     "bbox": [
+      -57.98049,
+      -23.59796,
+      -56.90472,
+      -22.60355
+     ],
+     "nubes": 19.6
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KWR_20261201T191646",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -56.58779,
+      -21.7021
+     ],
+     "nubes": 15.6
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KUQ_20261201T191646",
+     "bbox": [
+      -58.95987,
+      -23.59584,
+      -57.8776,
+      -22.59471
+     ],
+     "nubes": 13.3
+    },
+    {
+     "item": "S2B_MSIL2A_20261201T135749_R067_T21KWQ_20261201T191646",
+     "bbox": [
+      -57.0002,
+      -23.45725,
+      -56.79926,
+      -22.60583
+     ],
+     "nubes": 0.9
+    }
+   ],
+   "teselas_res_m": 10
+  },
+  {
+   "id": "rgb_20261213_s2",
+   "tipo": "imagen",
+   "archivo": "sentinel2/20261213_rgb_s2.webp",
+   "fecha": "2026-12-13",
+   "fuente": "Copernicus Sentinel-2 L2A, color real (TCI B04-B03-B02)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Imagen: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 1711.5,
+   "res_m": 53,
+   "px": [
+    4000,
+    3753
+   ],
+   "cubre_pct": 61.3,
+   "nubes_pct_escenas": [
+    28.3,
+    24.6,
+    8.0,
+    6.1,
+    3.5,
+    3.3,
+    2.3
+   ],
+   "lectura_concepcion_m": 7.54,
+   "teselas_url": "https://planetarycomputer.microsoft.com/api/data/v1/collections/sentinel-2-l2a/items/{item}/tiles/WebMercatorQuad/{z}/{x}/{y}@1x.webp?assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&color_formula=Gamma%20RGB%201.25%20Saturation%201.1",
+   "teselas": [
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KXR_20261213T165004",
+     "bbox": [
+      -56.03325,
+      -22.69243,
+      -54.95786,
+      -21.69102
+     ],
+     "nubes": 28.3
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KWR_20261213T165004",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -55.93124,
+      -21.70002
+     ],
+     "nubes": 24.6
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KWQ_20261213T165004",
+     "bbox": [
+      -57.0002,
+      -23.59836,
+      -55.92406,
+      -22.60294
+     ],
+     "nubes": 8.0
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KVR_20261213T165004",
+     "bbox": [
+      -57.24906,
+      -22.69536,
+      -56.90498,
+      -21.70316
+     ],
+     "nubes": 6.1
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KVQ_20261213T165004",
+     "bbox": [
+      -57.48406,
+      -23.59832,
+      -56.90434,
+      -22.60559
+     ],
+     "nubes": 3.5
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KWP_20261213T165004",
+     "bbox": [
+      -57.0002,
+      -24.50176,
+      -55.9165,
+      -23.5063
+     ],
+     "nubes": 3.3
+    },
+    {
+     "item": "S2C_MSIL2A_20261213T134731_R024_T21KVP_20261213T165004",
+     "bbox": [
+      -57.72169,
+      -24.50173,
+      -56.90366,
+      -23.5084
+     ],
+     "nubes": 2.3
+    }
+   ],
+   "teselas_res_m": 10,
+   "detalle": {
+    "archivo": "sentinel2/20261213_rgb_s2_10m_concepcion.webp",
+    "limites_4326": [
+     -57.62,
+     -23.55,
+     -57.28,
+     -23.2
+    ],
+    "res_m": 10,
+    "px": [
+     3474,
+     3896
+    ],
+    "peso_kb": 656.9
+   }
+  },
+  {
+   "id": "rgb_20261218_s2",
+   "tipo": "imagen",
+   "archivo": "sentinel2/20261218_rgb_s2.webp",
+   "fecha": "2026-12-18",
+   "fuente": "Copernicus Sentinel-2 L2A, color real (TCI B04-B03-B02)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Imagen: Copernicus Sentinel-2 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:3857",
+   "movil": false,
+   "peso_kb": 2718.6,
+   "res_m": 53,
+   "px": [
+    4000,
+    3753
+   ],
+   "cubre_pct": 100.0,
+   "nubes_pct_escenas": [
+    99.2,
+    84.2,
+    74.1,
+    69.5,
+    63.5,
+    62.4,
+    60.6,
+    57.9,
+    55.0,
+    50.3,
+    46.4,
+    43.7,
+    43.4,
+    33.9,
+    26.1,
+    0.0
+   ],
+   "lectura_concepcion_m": 8.47,
+   "teselas_url": "https://planetarycomputer.microsoft.com/api/data/v1/collections/sentinel-2-l2a/items/{item}/tiles/WebMercatorQuad/{z}/{x}/{y}@1x.webp?assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&color_formula=Gamma%20RGB%201.25%20Saturation%201.1",
+   "teselas": [
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KUP_20261218T183719",
+     "bbox": [
+      -58.97362,
+      -24.49913,
+      -57.88347,
+      -23.4977
+     ],
+     "nubes": 99.2
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KUQ_20261218T183719",
+     "bbox": [
+      -58.95987,
+      -23.59584,
+      -57.8776,
+      -22.59471
+     ],
+     "nubes": 84.2
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KVR_20261218T173047",
+     "bbox": [
+      -57.24853,
+      -22.69536,
+      -56.90498,
+      -21.70316
+     ],
+     "nubes": 74.1
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KWP_20261218T173047",
+     "bbox": [
+      -57.0002,
+      -24.50176,
+      -55.9165,
+      -23.5063
+     ],
+     "nubes": 69.5
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KWR_20261218T183719",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -56.57292,
+      -21.70205
+     ],
+     "nubes": 63.5
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KVQ_20261218T183719",
+     "bbox": [
+      -57.98049,
+      -23.598,
+      -56.90468,
+      -22.60355
+     ],
+     "nubes": 62.4
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KWQ_20261218T183719",
+     "bbox": [
+      -57.0002,
+      -23.52133,
+      -56.78442,
+      -22.60578
+     ],
+     "nubes": 60.6
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KVP_20261218T183719",
+     "bbox": [
+      -57.98738,
+      -24.50076,
+      -56.99744,
+      -23.50693
+     ],
+     "nubes": 57.9
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KVP_20261218T173047",
+     "bbox": [
+      -57.72109,
+      -24.50173,
+      -56.90366,
+      -23.50841
+     ],
+     "nubes": 55.0
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KVR_20261218T183719",
+     "bbox": [
+      -57.97395,
+      -22.69536,
+      -56.90498,
+      -21.7006
+     ],
+     "nubes": 50.3
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KVQ_20261218T173047",
+     "bbox": [
+      -57.4834,
+      -23.59832,
+      -56.90434,
+      -22.60559
+     ],
+     "nubes": 46.4
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KWQ_20261218T173047",
+     "bbox": [
+      -57.0002,
+      -23.59836,
+      -55.92406,
+      -22.60294
+     ],
+     "nubes": 43.7
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KUR_20261218T183719",
+     "bbox": [
+      -58.9468,
+      -22.69298,
+      -57.87201,
+      -21.69215
+     ],
+     "nubes": 43.4
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KWR_20261218T173047",
+     "bbox": [
+      -57.00019,
+      -22.69539,
+      -55.93124,
+      -21.70002
+     ],
+     "nubes": 33.9
+    },
+    {
+     "item": "S2B_MSIL2A_20261218T134729_R024_T21KXR_20261218T173047",
+     "bbox": [
+      -56.03325,
+      -22.69243,
+      -54.95786,
+      -21.69102
+     ],
+     "nubes": 26.1
+    },
+    {
+     "item": "S2A_MSIL2A_20261218T140051_R067_T21KWP_20261218T183719",
+     "bbox": [
+      -57.0002,
+      -23.52133,
+      -56.9975,
+      -23.51
+     ],
+     "nubes": 0.0
+    }
+   ],
+   "teselas_res_m": 10,
+   "detalle": {
+    "archivo": "sentinel2/20261218_rgb_s2_10m_concepcion.webp",
+    "limites_4326": [
+     -57.62,
+     -23.55,
+     -57.28,
+     -23.2
+    ],
+    "res_m": 10,
+    "px": [
+     3474,
+     3896
+    ],
+    "peso_kb": 1276.0
+   }
+  },
+  {
+   "id": "ciudad_calles",
+   "tipo": "geojson",
+   "archivo": "vectores/ciudad_calles.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "OpenStreetMap (Overpass)",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© OpenStreetMap contributors",
+   "limites_4326": [
+    -57.57888,
+    -23.46813,
+    -57.26906,
+    -23.30602
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 1019,
+   "peso_kb": 237.2
+  },
+  {
+   "id": "ciudad_manzanas",
+   "tipo": "geojson",
+   "archivo": "vectores/ciudad_manzanas.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "Derivadas de las calles de OpenStreetMap",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© OpenStreetMap contributors",
+   "limites_4326": [
+    -57.45782,
+    -23.43589,
+    -57.41336,
+    -23.38128
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 1025,
+   "peso_kb": 230.7
+  },
+  {
+   "id": "ciudad_barrios",
+   "tipo": "geojson",
+   "archivo": "vectores/ciudad_barrios.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "OpenStreetMap (admin_level=10)",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© OpenStreetMap contributors",
+   "limites_4326": [
+    -57.45833,
+    -23.43819,
+    -57.41411,
+    -23.38182
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 13,
+   "peso_kb": 9.8
+  },
+  {
+   "id": "ciudad_puntos",
+   "tipo": "geojson",
+   "archivo": "vectores/ciudad_puntos.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "OpenStreetMap (Overpass)",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© OpenStreetMap contributors",
+   "limites_4326": [
+    -57.46388,
+    -23.43627,
+    -57.42265,
+    -23.39194
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 36,
+   "peso_kb": 6.4
+  },
+  {
+   "id": "distritos",
+   "tipo": "geojson",
+   "archivo": "vectores/distritos.geojson",
+   "fecha": "2026-12-19",
+   "fuente": "DGEEC/INE, distritos 2019 (paraguay_2019_distritos)",
+   "licencia": "Datos públicos INE",
+   "atribucion": "INE Paraguay",
+   "limites_4326": [
+    -57.99378,
+    -23.50949,
+    -56.1258,
+    -22.07916
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "features": 14,
+   "peso_kb": 231.8
+  },
+  {
+   "id": "rios",
+   "tipo": "geojson",
+   "archivo": "vectores/rios.geojson",
+   "fecha": "2026-12-18",
+   "fuente": "OpenStreetMap (Overpass)",
+   "licencia": "ODbL 1.0",
+   "atribucion": "© OpenStreetMap contributors",
+   "limites_4326": [
+    -58.08971,
+    -23.76787,
+    -56.03522,
+    -21.98948
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 57,
+   "peso_kb": 220.5
+  },
+  {
+   "id": "estaciones",
+   "tipo": "geojson",
+   "archivo": "vectores/estaciones.geojson",
+   "fecha": "2026-12-19",
+   "fuente": "DMH-DINAC, Anuario Hidrológico 2022 (coordenadas)",
+   "licencia": "Datos públicos DMH",
+   "atribucion": "DMH-DINAC",
+   "limites_4326": [
+    -57.95886,
+    -25.27598,
+    -57.146,
+    -21.69173
+   ],
+   "srs": "EPSG:4326",
+   "movil": true,
+   "features": 5,
+   "peso_kb": 1.6
+  }
+ ],
+ "hilos": [
+  "agua",
+  "calibracion",
+  "dem",
+  "rgb",
+  "vectores"
+ ],
+ "lectura_concepcion_ultima": {
+  "fecha": "2026-12-19",
+  "lectura_m": 8.68,
+  "fuente": "DMH-DINAC"
+ },
+ "cero_calibrado": {
+  "valor_m": 61.68,
+  "error_m": 0.7,
+  "pendiente_m_km": 0.0296,
+  "fechas": [
+   "2026-12-01",
+   "2026-12-07",
+   "2026-12-12"
+  ],
+  "datum": "EGM2008 aprox. (FABDEM V1-2, heredado de Copernicus GLO-30). NO es MARPLA ni el cero oficial de la DMH",
+  "metodo": "Linea de agua de crecida (manual de referencia altimetrica, sec. 5 punto 4): borde de la mancha Sentinel conectada al rio, cotas FABDEM del lado tierra en terreno llano, mediana por tramos de 10 km y pendiente comun; cero = nivel en km 0 - lectura de Concepcion; promedio de fechas",
+  "fecha": "2026-12-19"
+ },
+ "escenarios": [
+  {
+   "id": "actual",
+   "lectura_m": 8.47,
+   "cota_agua_km0_m": 70.15,
+   "area_km2_aprox": 877.9,
+   "px_fuera_zona": 13,
+   "peso_kb": 14.0
+  },
+  {
+   "id": "mas050",
+   "lectura_m": 8.97,
+   "cota_agua_km0_m": 70.65,
+   "area_km2_aprox": 1007.8,
+   "px_fuera_zona": 13,
+   "peso_kb": 14.5
+  },
+  {
+   "id": "mas100",
+   "lectura_m": 9.47,
+   "cota_agua_km0_m": 71.15,
+   "area_km2_aprox": 1126.0,
+   "px_fuera_zona": 23,
+   "peso_kb": 14.6
+  },
+  {
+   "id": "record",
+   "lectura_m": 8.66,
+   "cota_agua_km0_m": 70.34,
+   "area_km2_aprox": 926.3,
+   "px_fuera_zona": 13,
+   "peso_kb": 14.2
+  },
+  {
+   "id": "pronostico",
+   "lectura_m": 8.97,
+   "cota_agua_km0_m": 70.65,
+   "area_km2_aprox": 1007.8,
+   "px_fuera_zona": 13,
+   "peso_kb": 14.5
+  }
+ ],
+ "lecturas": [
+  {
+   "fecha": "2026-08-01",
+   "estacion": "Asuncion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-01",
+   "estacion": "Concepcion",
+   "lectura_m": 2.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-01",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-01",
+   "estacion": "Vallemi",
+   "lectura_m": 3.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-02",
+   "estacion": "Asuncion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-02",
+   "estacion": "Concepcion",
+   "lectura_m": 2.27,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-02",
+   "estacion": "Rosario",
+   "lectura_m": 2.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-02",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-03",
+   "estacion": "Asuncion",
+   "lectura_m": 1.61,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-03",
+   "estacion": "Concepcion",
+   "lectura_m": 2.27,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-03",
+   "estacion": "Rosario",
+   "lectura_m": 2.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-03",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-04",
+   "estacion": "Asuncion",
+   "lectura_m": 1.6,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-04",
+   "estacion": "Concepcion",
+   "lectura_m": 2.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-04",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-04",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-05",
+   "estacion": "Asuncion",
+   "lectura_m": 1.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-05",
+   "estacion": "Concepcion",
+   "lectura_m": 2.23,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-05",
+   "estacion": "Rosario",
+   "lectura_m": 2.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-05",
+   "estacion": "Vallemi",
+   "lectura_m": 3.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-06",
+   "estacion": "Asuncion",
+   "lectura_m": 1.56,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-06",
+   "estacion": "Concepcion",
+   "lectura_m": 2.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-06",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-06",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-07",
+   "estacion": "Asuncion",
+   "lectura_m": 1.54,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-07",
+   "estacion": "Concepcion",
+   "lectura_m": 2.27,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-07",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-07",
+   "estacion": "Vallemi",
+   "lectura_m": 3.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-08",
+   "estacion": "Asuncion",
+   "lectura_m": 1.51,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-08",
+   "estacion": "Concepcion",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-08",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-08",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-09",
+   "estacion": "Asuncion",
+   "lectura_m": 1.49,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-09",
+   "estacion": "Concepcion",
+   "lectura_m": 2.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-09",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-09",
+   "estacion": "Vallemi",
+   "lectura_m": 3.03,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-10",
+   "estacion": "Asuncion",
+   "lectura_m": 1.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-10",
+   "estacion": "Concepcion",
+   "lectura_m": 2.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-10",
+   "estacion": "Rosario",
+   "lectura_m": 1.98,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-10",
+   "estacion": "Vallemi",
+   "lectura_m": 3.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-11",
+   "estacion": "Asuncion",
+   "lectura_m": 1.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-11",
+   "estacion": "Concepcion",
+   "lectura_m": 2.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-11",
+   "estacion": "Rosario",
+   "lectura_m": 1.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-11",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-12",
+   "estacion": "Asuncion",
+   "lectura_m": 1.49,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-12",
+   "estacion": "Concepcion",
+   "lectura_m": 2.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-12",
+   "estacion": "Rosario",
+   "lectura_m": 1.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-12",
+   "estacion": "Vallemi",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-13",
+   "estacion": "Asuncion",
+   "lectura_m": 1.52,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-13",
+   "estacion": "Concepcion",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-13",
+   "estacion": "Rosario",
+   "lectura_m": 1.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-13",
+   "estacion": "Vallemi",
+   "lectura_m": 3.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-14",
+   "estacion": "Asuncion",
+   "lectura_m": 1.51,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-14",
+   "estacion": "Concepcion",
+   "lectura_m": 2.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-14",
+   "estacion": "Rosario",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-14",
+   "estacion": "Vallemi",
+   "lectura_m": 3.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-15",
+   "estacion": "Asuncion",
+   "lectura_m": 1.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-15",
+   "estacion": "Concepcion",
+   "lectura_m": 2.23,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-15",
+   "estacion": "Rosario",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-15",
+   "estacion": "Vallemi",
+   "lectura_m": 3.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-16",
+   "estacion": "Asuncion",
+   "lectura_m": 1.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-16",
+   "estacion": "Concepcion",
+   "lectura_m": 2.21,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-16",
+   "estacion": "Rosario",
+   "lectura_m": 1.91,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-16",
+   "estacion": "Vallemi",
+   "lectura_m": 2.97,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-17",
+   "estacion": "Asuncion",
+   "lectura_m": 1.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-17",
+   "estacion": "Concepcion",
+   "lectura_m": 2.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-17",
+   "estacion": "Rosario",
+   "lectura_m": 1.91,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-17",
+   "estacion": "Vallemi",
+   "lectura_m": 2.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-18",
+   "estacion": "Asuncion",
+   "lectura_m": 1.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-18",
+   "estacion": "Concepcion",
+   "lectura_m": 2.19,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-18",
+   "estacion": "Rosario",
+   "lectura_m": 1.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-18",
+   "estacion": "Vallemi",
+   "lectura_m": 2.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-19",
+   "estacion": "Asuncion",
+   "lectura_m": 1.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-19",
+   "estacion": "Concepcion",
+   "lectura_m": 2.17,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-19",
+   "estacion": "Rosario",
+   "lectura_m": 1.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-19",
+   "estacion": "Vallemi",
+   "lectura_m": 2.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-20",
+   "estacion": "Asuncion",
+   "lectura_m": 1.39,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-20",
+   "estacion": "Concepcion",
+   "lectura_m": 2.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-20",
+   "estacion": "Rosario",
+   "lectura_m": 1.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-20",
+   "estacion": "Vallemi",
+   "lectura_m": 2.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-21",
+   "estacion": "Asuncion",
+   "lectura_m": 1.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-21",
+   "estacion": "Concepcion",
+   "lectura_m": 2.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-21",
+   "estacion": "Rosario",
+   "lectura_m": 1.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-21",
+   "estacion": "Vallemi",
+   "lectura_m": 2.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-22",
+   "estacion": "Asuncion",
+   "lectura_m": 1.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-22",
+   "estacion": "Concepcion",
+   "lectura_m": 2.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-22",
+   "estacion": "Rosario",
+   "lectura_m": 1.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-22",
+   "estacion": "Vallemi",
+   "lectura_m": 2.88,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-23",
+   "estacion": "Asuncion",
+   "lectura_m": 1.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-23",
+   "estacion": "Concepcion",
+   "lectura_m": 2.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-23",
+   "estacion": "Rosario",
+   "lectura_m": 1.75,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-23",
+   "estacion": "Vallemi",
+   "lectura_m": 2.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-24",
+   "estacion": "Asuncion",
+   "lectura_m": 1.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-24",
+   "estacion": "Concepcion",
+   "lectura_m": 2.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-24",
+   "estacion": "Rosario",
+   "lectura_m": 1.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-24",
+   "estacion": "Vallemi",
+   "lectura_m": 2.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-25",
+   "estacion": "Asuncion",
+   "lectura_m": 1.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-25",
+   "estacion": "Concepcion",
+   "lectura_m": 2.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-25",
+   "estacion": "Rosario",
+   "lectura_m": 1.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-25",
+   "estacion": "Vallemi",
+   "lectura_m": 2.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-26",
+   "estacion": "Asuncion",
+   "lectura_m": 1.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-26",
+   "estacion": "Concepcion",
+   "lectura_m": 2.03,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-26",
+   "estacion": "Rosario",
+   "lectura_m": 1.62,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-26",
+   "estacion": "Vallemi",
+   "lectura_m": 2.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-27",
+   "estacion": "Asuncion",
+   "lectura_m": 1.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-27",
+   "estacion": "Concepcion",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-27",
+   "estacion": "Rosario",
+   "lectura_m": 1.6,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-27",
+   "estacion": "Vallemi",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-28",
+   "estacion": "Asuncion",
+   "lectura_m": 0.96,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-28",
+   "estacion": "Concepcion",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-28",
+   "estacion": "Rosario",
+   "lectura_m": 1.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-28",
+   "estacion": "Vallemi",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-29",
+   "estacion": "Asuncion",
+   "lectura_m": 0.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-29",
+   "estacion": "Concepcion",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-29",
+   "estacion": "Rosario",
+   "lectura_m": 1.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-29",
+   "estacion": "Vallemi",
+   "lectura_m": 2.79,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-30",
+   "estacion": "Asuncion",
+   "lectura_m": 0.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-30",
+   "estacion": "Concepcion",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-30",
+   "estacion": "Rosario",
+   "lectura_m": 1.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-30",
+   "estacion": "Vallemi",
+   "lectura_m": 2.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-31",
+   "estacion": "Asuncion",
+   "lectura_m": 0.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-31",
+   "estacion": "Concepcion",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-31",
+   "estacion": "Rosario",
+   "lectura_m": 1.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-08-31",
+   "estacion": "Vallemi",
+   "lectura_m": 2.73,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-01",
+   "estacion": "Asuncion",
+   "lectura_m": 0.88,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-01",
+   "estacion": "Concepcion",
+   "lectura_m": 1.97,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-01",
+   "estacion": "Rosario",
+   "lectura_m": 1.45,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-01",
+   "estacion": "Vallemi",
+   "lectura_m": 2.72,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-02",
+   "estacion": "Asuncion",
+   "lectura_m": 0.85,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-02",
+   "estacion": "Concepcion",
+   "lectura_m": 1.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-02",
+   "estacion": "Rosario",
+   "lectura_m": 1.43,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-02",
+   "estacion": "Vallemi",
+   "lectura_m": 2.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-03",
+   "estacion": "Asuncion",
+   "lectura_m": 0.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-03",
+   "estacion": "Concepcion",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-03",
+   "estacion": "Rosario",
+   "lectura_m": 1.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-03",
+   "estacion": "Vallemi",
+   "lectura_m": 2.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-04",
+   "estacion": "Asuncion",
+   "lectura_m": 0.79,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-04",
+   "estacion": "Concepcion",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-04",
+   "estacion": "Rosario",
+   "lectura_m": 1.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-04",
+   "estacion": "Vallemi",
+   "lectura_m": 2.67,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-05",
+   "estacion": "Asuncion",
+   "lectura_m": 0.77,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-05",
+   "estacion": "Concepcion",
+   "lectura_m": 1.93,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-05",
+   "estacion": "Rosario",
+   "lectura_m": 1.38,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-05",
+   "estacion": "Vallemi",
+   "lectura_m": 2.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-06",
+   "estacion": "Asuncion",
+   "lectura_m": 0.75,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-06",
+   "estacion": "Concepcion",
+   "lectura_m": 1.91,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-06",
+   "estacion": "Rosario",
+   "lectura_m": 1.36,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-06",
+   "estacion": "Vallemi",
+   "lectura_m": 2.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-07",
+   "estacion": "Asuncion",
+   "lectura_m": 0.72,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-07",
+   "estacion": "Concepcion",
+   "lectura_m": 1.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-07",
+   "estacion": "Rosario",
+   "lectura_m": 1.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-07",
+   "estacion": "Vallemi",
+   "lectura_m": 2.6,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-08",
+   "estacion": "Asuncion",
+   "lectura_m": 0.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-08",
+   "estacion": "Concepcion",
+   "lectura_m": 1.83,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-08",
+   "estacion": "Rosario",
+   "lectura_m": 1.33,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-08",
+   "estacion": "Vallemi",
+   "lectura_m": 2.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-09",
+   "estacion": "Asuncion",
+   "lectura_m": 0.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-09",
+   "estacion": "Concepcion",
+   "lectura_m": 1.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-09",
+   "estacion": "Rosario",
+   "lectura_m": 1.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-09",
+   "estacion": "Vallemi",
+   "lectura_m": 2.57,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-10",
+   "estacion": "Asuncion",
+   "lectura_m": 0.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-10",
+   "estacion": "Concepcion",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-10",
+   "estacion": "Rosario",
+   "lectura_m": 1.31,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-10",
+   "estacion": "Vallemi",
+   "lectura_m": 2.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-11",
+   "estacion": "Asuncion",
+   "lectura_m": 0.61,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-11",
+   "estacion": "Concepcion",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-11",
+   "estacion": "Rosario",
+   "lectura_m": 1.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-11",
+   "estacion": "Vallemi",
+   "lectura_m": 2.54,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-12",
+   "estacion": "Asuncion",
+   "lectura_m": 0.59,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-12",
+   "estacion": "Concepcion",
+   "lectura_m": 1.79,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-12",
+   "estacion": "Rosario",
+   "lectura_m": 1.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-12",
+   "estacion": "Vallemi",
+   "lectura_m": 2.52,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-13",
+   "estacion": "Asuncion",
+   "lectura_m": 0.56,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-13",
+   "estacion": "Concepcion",
+   "lectura_m": 1.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-13",
+   "estacion": "Rosario",
+   "lectura_m": 1.27,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-13",
+   "estacion": "Vallemi",
+   "lectura_m": 2.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-14",
+   "estacion": "Asuncion",
+   "lectura_m": 0.53,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-14",
+   "estacion": "Concepcion",
+   "lectura_m": 1.74,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-14",
+   "estacion": "Rosario",
+   "lectura_m": 1.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-14",
+   "estacion": "Vallemi",
+   "lectura_m": 2.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-15",
+   "estacion": "Asuncion",
+   "lectura_m": 0.51,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-15",
+   "estacion": "Concepcion",
+   "lectura_m": 1.72,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-15",
+   "estacion": "Rosario",
+   "lectura_m": 1.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-15",
+   "estacion": "Vallemi",
+   "lectura_m": 2.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-16",
+   "estacion": "Asuncion",
+   "lectura_m": 0.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-16",
+   "estacion": "Concepcion",
+   "lectura_m": 1.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-16",
+   "estacion": "Rosario",
+   "lectura_m": 1.16,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-16",
+   "estacion": "Vallemi",
+   "lectura_m": 2.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-17",
+   "estacion": "Asuncion",
+   "lectura_m": 0.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-17",
+   "estacion": "Concepcion",
+   "lectura_m": 1.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-17",
+   "estacion": "Rosario",
+   "lectura_m": 1.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-17",
+   "estacion": "Vallemi",
+   "lectura_m": 2.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-18",
+   "estacion": "Asuncion",
+   "lectura_m": 0.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-18",
+   "estacion": "Concepcion",
+   "lectura_m": 1.67,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-18",
+   "estacion": "Rosario",
+   "lectura_m": 1.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-18",
+   "estacion": "Vallemi",
+   "lectura_m": 2.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-19",
+   "estacion": "Asuncion",
+   "lectura_m": 0.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-19",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-19",
+   "estacion": "Rosario",
+   "lectura_m": 1.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-19",
+   "estacion": "Vallemi",
+   "lectura_m": 2.4,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-20",
+   "estacion": "Asuncion",
+   "lectura_m": 0.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-20",
+   "estacion": "Concepcion",
+   "lectura_m": 1.67,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-20",
+   "estacion": "Rosario",
+   "lectura_m": 1.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-20",
+   "estacion": "Vallemi",
+   "lectura_m": 2.39,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-21",
+   "estacion": "Asuncion",
+   "lectura_m": 0.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-21",
+   "estacion": "Concepcion",
+   "lectura_m": 1.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-21",
+   "estacion": "Rosario",
+   "lectura_m": 1.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-21",
+   "estacion": "Vallemi",
+   "lectura_m": 2.37,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-22",
+   "estacion": "Asuncion",
+   "lectura_m": 0.47,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-22",
+   "estacion": "Concepcion",
+   "lectura_m": 1.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-22",
+   "estacion": "Rosario",
+   "lectura_m": 1.16,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-22",
+   "estacion": "Vallemi",
+   "lectura_m": 2.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-23",
+   "estacion": "Asuncion",
+   "lectura_m": 0.45,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-23",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-23",
+   "estacion": "Rosario",
+   "lectura_m": 1.18,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-23",
+   "estacion": "Vallemi",
+   "lectura_m": 2.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-24",
+   "estacion": "Asuncion",
+   "lectura_m": 0.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-24",
+   "estacion": "Concepcion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-24",
+   "estacion": "Rosario",
+   "lectura_m": 1.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-24",
+   "estacion": "Vallemi",
+   "lectura_m": 2.31,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-25",
+   "estacion": "Asuncion",
+   "lectura_m": 0.43,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-25",
+   "estacion": "Concepcion",
+   "lectura_m": 1.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-25",
+   "estacion": "Rosario",
+   "lectura_m": 1.13,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-25",
+   "estacion": "Vallemi",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-26",
+   "estacion": "Asuncion",
+   "lectura_m": 0.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-26",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-26",
+   "estacion": "Rosario",
+   "lectura_m": 1.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-26",
+   "estacion": "Vallemi",
+   "lectura_m": 2.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-27",
+   "estacion": "Asuncion",
+   "lectura_m": 0.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-27",
+   "estacion": "Concepcion",
+   "lectura_m": 1.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-27",
+   "estacion": "Rosario",
+   "lectura_m": 1.11,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-27",
+   "estacion": "Vallemi",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-28",
+   "estacion": "Asuncion",
+   "lectura_m": 0.43,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-28",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-28",
+   "estacion": "Rosario",
+   "lectura_m": 1.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-28",
+   "estacion": "Vallemi",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-29",
+   "estacion": "Asuncion",
+   "lectura_m": 0.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-29",
+   "estacion": "Concepcion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-29",
+   "estacion": "Rosario",
+   "lectura_m": 1.11,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-29",
+   "estacion": "Vallemi",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-30",
+   "estacion": "Asuncion",
+   "lectura_m": 0.49,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-30",
+   "estacion": "Concepcion",
+   "lectura_m": 1.62,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-30",
+   "estacion": "Rosario",
+   "lectura_m": 1.16,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-09-30",
+   "estacion": "Vallemi",
+   "lectura_m": 2.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-01",
+   "estacion": "Asuncion",
+   "lectura_m": 0.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-01",
+   "estacion": "Concepcion",
+   "lectura_m": 1.6,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-01",
+   "estacion": "Rosario",
+   "lectura_m": 1.19,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-01",
+   "estacion": "Vallemi",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-02",
+   "estacion": "Asuncion",
+   "lectura_m": 0.49,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-02",
+   "estacion": "Concepcion",
+   "lectura_m": 1.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-02",
+   "estacion": "Rosario",
+   "lectura_m": 1.19,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-02",
+   "estacion": "Vallemi",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-03",
+   "estacion": "Asuncion",
+   "lectura_m": 0.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-03",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-03",
+   "estacion": "Rosario",
+   "lectura_m": 1.17,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-03",
+   "estacion": "Vallemi",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-04",
+   "estacion": "Asuncion",
+   "lectura_m": 0.57,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-04",
+   "estacion": "Concepcion",
+   "lectura_m": 1.74,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-04",
+   "estacion": "Rosario",
+   "lectura_m": 1.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-04",
+   "estacion": "Vallemi",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-05",
+   "estacion": "Asuncion",
+   "lectura_m": 0.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-05",
+   "estacion": "Concepcion",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-05",
+   "estacion": "Rosario",
+   "lectura_m": 1.16,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-05",
+   "estacion": "Vallemi",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-06",
+   "estacion": "Asuncion",
+   "lectura_m": 0.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-06",
+   "estacion": "Concepcion",
+   "lectura_m": 1.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-06",
+   "estacion": "Rosario",
+   "lectura_m": 1.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-06",
+   "estacion": "Vallemi",
+   "lectura_m": 2.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-07",
+   "estacion": "Asuncion",
+   "lectura_m": 0.73,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-07",
+   "estacion": "Concepcion",
+   "lectura_m": 1.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-07",
+   "estacion": "Rosario",
+   "lectura_m": 1.31,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-07",
+   "estacion": "Vallemi",
+   "lectura_m": 2.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-08",
+   "estacion": "Asuncion",
+   "lectura_m": 0.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-08",
+   "estacion": "Concepcion",
+   "lectura_m": 1.97,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-08",
+   "estacion": "Rosario",
+   "lectura_m": 1.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-08",
+   "estacion": "Vallemi",
+   "lectura_m": 2.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-09",
+   "estacion": "Asuncion",
+   "lectura_m": 0.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-09",
+   "estacion": "Concepcion",
+   "lectura_m": 2.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-09",
+   "estacion": "Rosario",
+   "lectura_m": 1.45,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-09",
+   "estacion": "Vallemi",
+   "lectura_m": 2.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-10",
+   "estacion": "Asuncion",
+   "lectura_m": 1.19,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-10",
+   "estacion": "Concepcion",
+   "lectura_m": 2.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-10",
+   "estacion": "Rosario",
+   "lectura_m": 1.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-10",
+   "estacion": "Vallemi",
+   "lectura_m": 2.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-11",
+   "estacion": "Asuncion",
+   "lectura_m": 1.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-11",
+   "estacion": "Concepcion",
+   "lectura_m": 2.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-11",
+   "estacion": "Rosario",
+   "lectura_m": 2.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-11",
+   "estacion": "Vallemi",
+   "lectura_m": 2.88,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-12",
+   "estacion": "Asuncion",
+   "lectura_m": 1.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-12",
+   "estacion": "Concepcion",
+   "lectura_m": 2.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-12",
+   "estacion": "Rosario",
+   "lectura_m": 2.52,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-12",
+   "estacion": "Vallemi",
+   "lectura_m": 2.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-13",
+   "estacion": "Asuncion",
+   "lectura_m": 2.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-13",
+   "estacion": "Concepcion",
+   "lectura_m": 2.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-13",
+   "estacion": "Rosario",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-13",
+   "estacion": "Vallemi",
+   "lectura_m": 2.85,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-14",
+   "estacion": "Asuncion",
+   "lectura_m": 2.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-14",
+   "estacion": "Concepcion",
+   "lectura_m": 2.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-14",
+   "estacion": "Rosario",
+   "lectura_m": 2.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-14",
+   "estacion": "Vallemi",
+   "lectura_m": 2.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-15",
+   "estacion": "Asuncion",
+   "lectura_m": 2.44,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-15",
+   "estacion": "Concepcion",
+   "lectura_m": 2.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-15",
+   "estacion": "Rosario",
+   "lectura_m": 3.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-15",
+   "estacion": "Vallemi",
+   "lectura_m": 2.85,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-16",
+   "estacion": "Asuncion",
+   "lectura_m": 2.56,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-16",
+   "estacion": "Concepcion",
+   "lectura_m": 2.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-16",
+   "estacion": "Rosario",
+   "lectura_m": 3.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-16",
+   "estacion": "Vallemi",
+   "lectura_m": 2.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-17",
+   "estacion": "Asuncion",
+   "lectura_m": 2.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-17",
+   "estacion": "Concepcion",
+   "lectura_m": 2.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-17",
+   "estacion": "Rosario",
+   "lectura_m": 3.11,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-17",
+   "estacion": "Vallemi",
+   "lectura_m": 3.03,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-18",
+   "estacion": "Asuncion",
+   "lectura_m": 2.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-18",
+   "estacion": "Concepcion",
+   "lectura_m": 2.74,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-18",
+   "estacion": "Rosario",
+   "lectura_m": 3.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-18",
+   "estacion": "Vallemi",
+   "lectura_m": 3.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-19",
+   "estacion": "Asuncion",
+   "lectura_m": 2.73,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-19",
+   "estacion": "Concepcion",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-19",
+   "estacion": "Rosario",
+   "lectura_m": 3.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-19",
+   "estacion": "Vallemi",
+   "lectura_m": 3.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-20",
+   "estacion": "Asuncion",
+   "lectura_m": 2.77,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-20",
+   "estacion": "Concepcion",
+   "lectura_m": 2.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-20",
+   "estacion": "Rosario",
+   "lectura_m": 3.13,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-20",
+   "estacion": "Vallemi",
+   "lectura_m": 3.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-21",
+   "estacion": "Asuncion",
+   "lectura_m": 2.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-21",
+   "estacion": "Concepcion",
+   "lectura_m": 2.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-21",
+   "estacion": "Rosario",
+   "lectura_m": 3.13,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-21",
+   "estacion": "Vallemi",
+   "lectura_m": 3.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-22",
+   "estacion": "Asuncion",
+   "lectura_m": 2.83,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-22",
+   "estacion": "Concepcion",
+   "lectura_m": 2.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-22",
+   "estacion": "Rosario",
+   "lectura_m": 3.17,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-22",
+   "estacion": "Vallemi",
+   "lectura_m": 3.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-23",
+   "estacion": "Asuncion",
+   "lectura_m": 2.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-23",
+   "estacion": "Concepcion",
+   "lectura_m": 2.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-23",
+   "estacion": "Rosario",
+   "lectura_m": 3.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-23",
+   "estacion": "Vallemi",
+   "lectura_m": 3.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-24",
+   "estacion": "Asuncion",
+   "lectura_m": 2.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-24",
+   "estacion": "Concepcion",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-24",
+   "estacion": "Rosario",
+   "lectura_m": 3.22,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-24",
+   "estacion": "Vallemi",
+   "lectura_m": 2.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-25",
+   "estacion": "Asuncion",
+   "lectura_m": 2.98,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-25",
+   "estacion": "Concepcion",
+   "lectura_m": 2.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-25",
+   "estacion": "Rosario",
+   "lectura_m": 3.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-25",
+   "estacion": "Vallemi",
+   "lectura_m": 2.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-26",
+   "estacion": "Asuncion",
+   "lectura_m": 3.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-26",
+   "estacion": "Concepcion",
+   "lectura_m": 2.56,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-26",
+   "estacion": "Rosario",
+   "lectura_m": 3.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-26",
+   "estacion": "Vallemi",
+   "lectura_m": 2.77,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-27",
+   "estacion": "Asuncion",
+   "lectura_m": 3.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-27",
+   "estacion": "Concepcion",
+   "lectura_m": 2.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-27",
+   "estacion": "Rosario",
+   "lectura_m": 3.19,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-27",
+   "estacion": "Vallemi",
+   "lectura_m": 2.72,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-28",
+   "estacion": "Asuncion",
+   "lectura_m": 2.99,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-28",
+   "estacion": "Concepcion",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-28",
+   "estacion": "Rosario",
+   "lectura_m": 3.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-28",
+   "estacion": "Vallemi",
+   "lectura_m": 2.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-29",
+   "estacion": "Asuncion",
+   "lectura_m": 2.93,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-29",
+   "estacion": "Concepcion",
+   "lectura_m": 2.21,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-29",
+   "estacion": "Rosario",
+   "lectura_m": 2.93,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-29",
+   "estacion": "Vallemi",
+   "lectura_m": 2.71,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-30",
+   "estacion": "Asuncion",
+   "lectura_m": 2.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-30",
+   "estacion": "Concepcion",
+   "lectura_m": 2.16,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-30",
+   "estacion": "Rosario",
+   "lectura_m": 2.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-30",
+   "estacion": "Vallemi",
+   "lectura_m": 2.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-31",
+   "estacion": "Asuncion",
+   "lectura_m": 2.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-31",
+   "estacion": "Concepcion",
+   "lectura_m": 2.11,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-31",
+   "estacion": "Rosario",
+   "lectura_m": 2.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-10-31",
+   "estacion": "Vallemi",
+   "lectura_m": 2.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-01",
+   "estacion": "Asuncion",
+   "lectura_m": 2.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-01",
+   "estacion": "Concepcion",
+   "lectura_m": 2.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-01",
+   "estacion": "Rosario",
+   "lectura_m": 2.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-01",
+   "estacion": "Vallemi",
+   "lectura_m": 2.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-02",
+   "estacion": "Asuncion",
+   "lectura_m": 2.57,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-02",
+   "estacion": "Concepcion",
+   "lectura_m": 2.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-02",
+   "estacion": "Rosario",
+   "lectura_m": 2.48,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-02",
+   "estacion": "Vallemi",
+   "lectura_m": 2.53,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-03",
+   "estacion": "Asuncion",
+   "lectura_m": 2.57,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-03",
+   "estacion": "Concepcion",
+   "lectura_m": 2.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-03",
+   "estacion": "Rosario",
+   "lectura_m": 2.37,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-03",
+   "estacion": "Vallemi",
+   "lectura_m": 2.51,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-04",
+   "estacion": "Asuncion",
+   "lectura_m": 2.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-04",
+   "estacion": "Concepcion",
+   "lectura_m": 1.98,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-04",
+   "estacion": "Rosario",
+   "lectura_m": 2.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-04",
+   "estacion": "Vallemi",
+   "lectura_m": 2.46,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-05",
+   "estacion": "Asuncion",
+   "lectura_m": 2.45,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-05",
+   "estacion": "Concepcion",
+   "lectura_m": 1.96,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-05",
+   "estacion": "Rosario",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-05",
+   "estacion": "Vallemi",
+   "lectura_m": 2.43,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-06",
+   "estacion": "Asuncion",
+   "lectura_m": 2.39,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-06",
+   "estacion": "Concepcion",
+   "lectura_m": 1.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-06",
+   "estacion": "Rosario",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-06",
+   "estacion": "Vallemi",
+   "lectura_m": 2.4,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-07",
+   "estacion": "Asuncion",
+   "lectura_m": 2.33,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-07",
+   "estacion": "Concepcion",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-07",
+   "estacion": "Rosario",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-07",
+   "estacion": "Vallemi",
+   "lectura_m": 2.37,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-08",
+   "estacion": "Asuncion",
+   "lectura_m": 2.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-08",
+   "estacion": "Concepcion",
+   "lectura_m": 1.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-08",
+   "estacion": "Rosario",
+   "lectura_m": 2.21,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-08",
+   "estacion": "Vallemi",
+   "lectura_m": 2.33,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-09",
+   "estacion": "Asuncion",
+   "lectura_m": 2.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-09",
+   "estacion": "Concepcion",
+   "lectura_m": 1.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-09",
+   "estacion": "Rosario",
+   "lectura_m": 2.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-09",
+   "estacion": "Vallemi",
+   "lectura_m": 2.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-10",
+   "estacion": "Asuncion",
+   "lectura_m": 2.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-10",
+   "estacion": "Concepcion",
+   "lectura_m": 1.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-10",
+   "estacion": "Rosario",
+   "lectura_m": 2.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-10",
+   "estacion": "Vallemi",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-11",
+   "estacion": "Asuncion",
+   "lectura_m": 2.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-11",
+   "estacion": "Concepcion",
+   "lectura_m": 1.71,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-11",
+   "estacion": "Rosario",
+   "lectura_m": 2.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-11",
+   "estacion": "Vallemi",
+   "lectura_m": 2.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-12",
+   "estacion": "Asuncion",
+   "lectura_m": 1.99,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-12",
+   "estacion": "Concepcion",
+   "lectura_m": 1.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-12",
+   "estacion": "Rosario",
+   "lectura_m": 1.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-12",
+   "estacion": "Vallemi",
+   "lectura_m": 2.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-13",
+   "estacion": "Asuncion",
+   "lectura_m": 1.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-13",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-13",
+   "estacion": "Rosario",
+   "lectura_m": 1.88,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-13",
+   "estacion": "Vallemi",
+   "lectura_m": 2.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-14",
+   "estacion": "Asuncion",
+   "lectura_m": 1.85,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-14",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-14",
+   "estacion": "Rosario",
+   "lectura_m": 1.85,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-14",
+   "estacion": "Vallemi",
+   "lectura_m": 2.18,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-15",
+   "estacion": "Asuncion",
+   "lectura_m": 1.81,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-15",
+   "estacion": "Concepcion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-15",
+   "estacion": "Rosario",
+   "lectura_m": 1.83,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-15",
+   "estacion": "Vallemi",
+   "lectura_m": 2.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-16",
+   "estacion": "Asuncion",
+   "lectura_m": 1.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-16",
+   "estacion": "Concepcion",
+   "lectura_m": 1.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-16",
+   "estacion": "Rosario",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-16",
+   "estacion": "Vallemi",
+   "lectura_m": 2.13,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-17",
+   "estacion": "Asuncion",
+   "lectura_m": 1.71,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-17",
+   "estacion": "Concepcion",
+   "lectura_m": 1.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-17",
+   "estacion": "Rosario",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-17",
+   "estacion": "Vallemi",
+   "lectura_m": 2.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-18",
+   "estacion": "Asuncion",
+   "lectura_m": 1.73,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-18",
+   "estacion": "Concepcion",
+   "lectura_m": 1.64,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-18",
+   "estacion": "Rosario",
+   "lectura_m": 1.79,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-18",
+   "estacion": "Vallemi",
+   "lectura_m": 2.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-19",
+   "estacion": "Asuncion",
+   "lectura_m": 1.74,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-19",
+   "estacion": "Concepcion",
+   "lectura_m": 1.66,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-19",
+   "estacion": "Rosario",
+   "lectura_m": 1.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-19",
+   "estacion": "Vallemi",
+   "lectura_m": 2.36,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-20",
+   "estacion": "Asuncion",
+   "lectura_m": 1.77,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-20",
+   "estacion": "Concepcion",
+   "lectura_m": 1.8,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-20",
+   "estacion": "Rosario",
+   "lectura_m": 2.0,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-20",
+   "estacion": "Vallemi",
+   "lectura_m": 2.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-21",
+   "estacion": "Asuncion",
+   "lectura_m": 1.83,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-21",
+   "estacion": "Concepcion",
+   "lectura_m": 1.96,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-21",
+   "estacion": "Rosario",
+   "lectura_m": 2.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-21",
+   "estacion": "Vallemi",
+   "lectura_m": 2.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-22",
+   "estacion": "Asuncion",
+   "lectura_m": 1.89,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-22",
+   "estacion": "Concepcion",
+   "lectura_m": 2.4,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-22",
+   "estacion": "Rosario",
+   "lectura_m": 2.24,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-23",
+   "estacion": "Asuncion",
+   "lectura_m": 2.05,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-23",
+   "estacion": "Concepcion",
+   "lectura_m": 3.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-23",
+   "estacion": "Rosario",
+   "lectura_m": 2.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-24",
+   "estacion": "Asuncion",
+   "lectura_m": 2.23,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-24",
+   "estacion": "Concepcion",
+   "lectura_m": 3.56,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-24",
+   "estacion": "Rosario",
+   "lectura_m": 2.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-25",
+   "estacion": "Asuncion",
+   "lectura_m": 2.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-25",
+   "estacion": "Concepcion",
+   "lectura_m": 3.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-25",
+   "estacion": "Rosario",
+   "lectura_m": 3.2,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-26",
+   "estacion": "Asuncion",
+   "lectura_m": 2.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-26",
+   "estacion": "Concepcion",
+   "lectura_m": 4.38,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-26",
+   "estacion": "Rosario",
+   "lectura_m": 3.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-26",
+   "estacion": "Vallemi",
+   "lectura_m": 5.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-27",
+   "estacion": "Asuncion",
+   "lectura_m": 3.07,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-27",
+   "estacion": "Concepcion",
+   "lectura_m": 4.79,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-27",
+   "estacion": "Rosario",
+   "lectura_m": 3.98,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-27",
+   "estacion": "Vallemi",
+   "lectura_m": 5.45,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-28",
+   "estacion": "Asuncion",
+   "lectura_m": 3.33,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-28",
+   "estacion": "Concepcion",
+   "lectura_m": 5.18,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-28",
+   "estacion": "Rosario",
+   "lectura_m": 4.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-28",
+   "estacion": "Vallemi",
+   "lectura_m": 5.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-29",
+   "estacion": "Asuncion",
+   "lectura_m": 3.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-29",
+   "estacion": "Concepcion",
+   "lectura_m": 5.58,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-29",
+   "estacion": "Rosario",
+   "lectura_m": 4.62,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-29",
+   "estacion": "Vallemi",
+   "lectura_m": 5.96,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-30",
+   "estacion": "Asuncion",
+   "lectura_m": 3.76,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-30",
+   "estacion": "Concepcion",
+   "lectura_m": 5.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-30",
+   "estacion": "Rosario",
+   "lectura_m": 4.91,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-11-30",
+   "estacion": "Vallemi",
+   "lectura_m": 6.07,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-01",
+   "estacion": "Asuncion",
+   "lectura_m": 3.96,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-01",
+   "estacion": "Concepcion",
+   "lectura_m": 6.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-01",
+   "estacion": "Rosario",
+   "lectura_m": 5.28,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-01",
+   "estacion": "Vallemi",
+   "lectura_m": 6.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-02",
+   "estacion": "Asuncion",
+   "lectura_m": 4.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-02",
+   "estacion": "Concepcion",
+   "lectura_m": 6.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-02",
+   "estacion": "Rosario",
+   "lectura_m": 5.52,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-02",
+   "estacion": "Vallemi",
+   "lectura_m": 6.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-03",
+   "estacion": "Asuncion",
+   "lectura_m": 4.53,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-03",
+   "estacion": "Concepcion",
+   "lectura_m": 6.55,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-03",
+   "estacion": "Rosario",
+   "lectura_m": 5.83,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-03",
+   "estacion": "Vallemi",
+   "lectura_m": 6.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-04",
+   "estacion": "Asuncion",
+   "lectura_m": 4.75,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-04",
+   "estacion": "Concepcion",
+   "lectura_m": 6.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-04",
+   "estacion": "Rosario",
+   "lectura_m": 5.98,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-04",
+   "estacion": "Vallemi",
+   "lectura_m": 6.06,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-05",
+   "estacion": "Asuncion",
+   "lectura_m": 4.94,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-05",
+   "estacion": "Concepcion",
+   "lectura_m": 6.78,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-05",
+   "estacion": "Rosario",
+   "lectura_m": 6.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-05",
+   "estacion": "Vallemi",
+   "lectura_m": 6.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-06",
+   "estacion": "Asuncion",
+   "lectura_m": 5.12,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-06",
+   "estacion": "Concepcion",
+   "lectura_m": 6.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-06",
+   "estacion": "Rosario",
+   "lectura_m": 6.25,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-06",
+   "estacion": "Vallemi",
+   "lectura_m": 6.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-07",
+   "estacion": "Asuncion",
+   "lectura_m": 5.32,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-07",
+   "estacion": "Concepcion",
+   "lectura_m": 6.92,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-07",
+   "estacion": "Rosario",
+   "lectura_m": 6.41,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-07",
+   "estacion": "Vallemi",
+   "lectura_m": 6.06,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-08",
+   "estacion": "Asuncion",
+   "lectura_m": 5.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-08",
+   "estacion": "Concepcion",
+   "lectura_m": 6.95,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-08",
+   "estacion": "Rosario",
+   "lectura_m": 6.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-08",
+   "estacion": "Vallemi",
+   "lectura_m": 6.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-09",
+   "estacion": "Asuncion",
+   "lectura_m": 5.73,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-09",
+   "estacion": "Concepcion",
+   "lectura_m": 7.04,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-09",
+   "estacion": "Rosario",
+   "lectura_m": 6.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-09",
+   "estacion": "Vallemi",
+   "lectura_m": 6.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-10",
+   "estacion": "Asuncion",
+   "lectura_m": 5.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-10",
+   "estacion": "Concepcion",
+   "lectura_m": 7.18,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-10",
+   "estacion": "Rosario",
+   "lectura_m": 6.71,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-10",
+   "estacion": "Vallemi",
+   "lectura_m": 6.15,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-11",
+   "estacion": "Asuncion",
+   "lectura_m": 6.08,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-11",
+   "estacion": "Concepcion",
+   "lectura_m": 7.27,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-11",
+   "estacion": "Rosario",
+   "lectura_m": 6.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-11",
+   "estacion": "Vallemi",
+   "lectura_m": 6.26,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-12",
+   "estacion": "Asuncion",
+   "lectura_m": 6.38,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-12",
+   "estacion": "Concepcion",
+   "lectura_m": 7.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-12",
+   "estacion": "Vallemi",
+   "lectura_m": 6.42,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-13",
+   "estacion": "Asuncion",
+   "lectura_m": 6.63,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-13",
+   "estacion": "Concepcion",
+   "lectura_m": 7.54,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-13",
+   "estacion": "Vallemi",
+   "lectura_m": 6.59,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-14",
+   "estacion": "Asuncion",
+   "lectura_m": 6.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-14",
+   "estacion": "Concepcion",
+   "lectura_m": 7.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-14",
+   "estacion": "Vallemi",
+   "lectura_m": 6.72,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-15",
+   "estacion": "Asuncion",
+   "lectura_m": 7.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-15",
+   "estacion": "Concepcion",
+   "lectura_m": 7.87,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-15",
+   "estacion": "Rosario",
+   "lectura_m": 7.86,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-15",
+   "estacion": "Vallemi",
+   "lectura_m": 6.9,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-16",
+   "estacion": "Asuncion",
+   "lectura_m": 7.3,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-16",
+   "estacion": "Concepcion",
+   "lectura_m": 8.1,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-16",
+   "estacion": "Rosario",
+   "lectura_m": 8.02,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-16",
+   "estacion": "Vallemi",
+   "lectura_m": 7.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-17",
+   "estacion": "Asuncion",
+   "lectura_m": 7.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-17",
+   "estacion": "Concepcion",
+   "lectura_m": 8.29,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-17",
+   "estacion": "Rosario",
+   "lectura_m": 8.22,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-17",
+   "estacion": "Vallemi",
+   "lectura_m": 7.35,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-18",
+   "estacion": "Asuncion",
+   "lectura_m": 7.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-18",
+   "estacion": "Concepcion",
+   "lectura_m": 8.47,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-18",
+   "estacion": "Rosario",
+   "lectura_m": 8.4,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-18",
+   "estacion": "Vallemi",
+   "lectura_m": 7.54,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-19",
+   "estacion": "Asuncion",
+   "lectura_m": 8.07,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-19",
+   "estacion": "Concepcion",
+   "lectura_m": 8.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-19",
+   "estacion": "Rosario",
+   "lectura_m": 8.52,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-19",
+   "estacion": "Vallemi",
+   "lectura_m": 7.7,
+   "fuente": "DMH-DINAC"
+  }
+ ],
+ "fuente_dem": "FABDEM V1-2",
+ "datum_vertical": "EGM2008 aprox. (FABDEM, heredado de Copernicus GLO-30)",
+ "km_base_canal_b": -100,
+ "pendiente_rio_cm_km": {
+  "vallemi_concepcion": {
+   "km": [
+    0,
+    213.2
+   ],
+   "cota_concepcion": 66.5,
+   "cota_vallemi": 70.0,
+   "cm_km_extremos": 1.64,
+   "cm_km_ajuste_perfil": 1.29,
+   "cm_km_ajuste_crudo": 1.29
+  },
+  "aguas_abajo": {
+   "km": [
+    -54,
+    0
+   ],
+   "cota_extremo": 65.0,
+   "cm_km_extremos": 2.78,
+   "cm_km_ajuste_perfil": 2.94,
+   "cm_km_ajuste_crudo": 2.94
+  },
+  "todo": {
+   "km": [
+    -54,
+    237
+   ],
+   "cm_km_ajuste_perfil": 1.71
+  },
+  "nota": "el agua de FABDEM viene aplanada en escalones de 0,5 m (edicion de agua de Copernicus GLO-30, tomas 2011-2015): pendiente orientativa"
+ },
+ "fecha_datos": "2026-12-19",
+ "autoria": {
+  "autor": "Raúl Carrillo · RuralisData",
+  "derechos": "© 2026 RAÚL CARRILLO V. · RuralisData. Todos los derechos reservados.",
+  "huella": "RCV-CRECIDA-PUBLICA-0.5.0-20261219"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Crecida río Paraguay · Concepción",
+ "short_name": "Crecida Concepción",
+ "description": "Mapa de crecida del río Paraguay en Concepción · © 2026 RAÚL CARRILLO V. · RuralisData · RCV-CRECIDA-PUBLICA-0.5.0-20261219",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#16a34a",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
