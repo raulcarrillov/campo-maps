@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T22:36:46",
+ "generado": "2026-12-23T08:40:24",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -1564,8 +1564,8 @@
   "vectores"
  ],
  "lectura_concepcion_ultima": {
-  "fecha": "2026-12-22",
-  "lectura_m": 9.5,
+  "fecha": "2026-12-23",
+  "lectura_m": 9.65,
   "fuente": "DMH-DINAC"
  },
  "cero_calibrado": {
@@ -5562,12 +5562,36 @@
    "estacion": "Vallemi",
    "lectura_m": 7.84,
    "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estacion": "Asuncion",
+   "lectura_m": 8.82,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estacion": "Concepcion",
+   "lectura_m": 9.65,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estacion": "Rosario",
+   "lectura_m": 9.06,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-23",
+   "estacion": "Vallemi",
+   "lectura_m": 7.84,
+   "fuente": "DMH-DINAC"
   }
  ],
  "fecha_datos": "2026-12-19",
  "autoria": {
   "autor": "Raúl Carrillo · RuralisData",
   "derechos": "© 2026 RAÚL CARRILLO V. · RuralisData. Todos los derechos reservados.",
-  "huella": "RCV-CRECIDA-PUBLICA-0.7.1-20261222"
+  "huella": "RCV-CRECIDA-PUBLICA-0.7.1-20261223"
  }
 }
