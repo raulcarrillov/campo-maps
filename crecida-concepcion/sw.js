@@ -1,8 +1,8 @@
 /*! Mapa de crecida del río Paraguay · v0.6.0 · © 2026 RAÚL CARRILLO V. · RuralisData. Todos los derechos reservados. RCV-CRECIDA-PUBLICA-0.6.0-20261222 */
-/* Service worker de la app de crecida (publica v0.6.0, armado 20261222065623).
+/* Service worker de la app de crecida (publica v0.6.0, armado 20261222212253).
    App y datos: primero lo guardado (funciona sin senal). Los datos nuevos los baja el boton "Actualizar datos"
    con ?red=..., que pasa directo a la red. Los tiles de OpenStreetMap (otro origen) NUNCA se guardan. */
-var ED = 'publica', APP = 'crecida-' + ED + '-app-0.6.0-20261222065623', DAT = 'crecida-' + ED + '-datos';
+var ED = 'publica', APP = 'crecida-' + ED + '-app-0.6.0-20261222212253', DAT = 'crecida-' + ED + '-datos';
 var SHELL = ["index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener('install', function(e){

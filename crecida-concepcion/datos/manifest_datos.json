@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T06:56:23",
+ "generado": "2026-12-22T21:22:52",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -1688,8 +1688,8 @@
   "vectores"
  ],
  "lectura_concepcion_ultima": {
-  "fecha": "2026-12-21",
-  "lectura_m": 9.3,
+  "fecha": "2026-12-22",
+  "lectura_m": 9.5,
   "fuente": "DMH-DINAC"
  },
  "cero_calibrado": {
@@ -5134,6 +5134,30 @@
   },
   {
    "fecha": "2026-12-21",
+   "estacion": "Vallemi",
+   "lectura_m": 7.84,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-22",
+   "estacion": "Asuncion",
+   "lectura_m": 8.68,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-22",
+   "estacion": "Concepcion",
+   "lectura_m": 9.5,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-22",
+   "estacion": "Rosario",
+   "lectura_m": 8.99,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-22",
    "estacion": "Vallemi",
    "lectura_m": 7.84,
    "fuente": "DMH-DINAC"
