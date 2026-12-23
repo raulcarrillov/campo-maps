@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T21:22:52",
+ "generado": "2026-12-22T22:36:46",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -567,131 +567,6 @@
    "lectura_concepcion_m": 8.68,
    "cobertura_archivo": "agua/mosaico_s1_partes.geojson",
    "regla": "para cada lugar, la pasada de radar mas reciente que lo vio (hasta 13 dias antes de la ultima)"
-  },
-  {
-   "id": "escenario_actual",
-   "tipo": "imagen",
-   "archivo": "escenarios/escenario_actual.png",
-   "fecha": "2026-12-19",
-   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
-   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
-   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
-   "limites_4326": [
-    -58.09065,
-    -23.771217,
-    -56.02934,
-    -21.98942
-   ],
-   "srs": "EPSG:3857",
-   "movil": true,
-   "peso_kb": 14.0,
-   "lectura_m": 8.47,
-   "cota_agua_km0_m": 70.15,
-   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
-   "px": [
-    2349,
-    2204
-   ]
-  },
-  {
-   "id": "escenario_mas050",
-   "tipo": "imagen",
-   "archivo": "escenarios/escenario_mas050.png",
-   "fecha": "2026-12-19",
-   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
-   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
-   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
-   "limites_4326": [
-    -58.09065,
-    -23.771217,
-    -56.02934,
-    -21.98942
-   ],
-   "srs": "EPSG:3857",
-   "movil": true,
-   "peso_kb": 14.5,
-   "lectura_m": 8.97,
-   "cota_agua_km0_m": 70.65,
-   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
-   "px": [
-    2349,
-    2204
-   ]
-  },
-  {
-   "id": "escenario_mas100",
-   "tipo": "imagen",
-   "archivo": "escenarios/escenario_mas100.png",
-   "fecha": "2026-12-19",
-   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
-   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
-   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
-   "limites_4326": [
-    -58.09065,
-    -23.771217,
-    -56.02934,
-    -21.98942
-   ],
-   "srs": "EPSG:3857",
-   "movil": true,
-   "peso_kb": 14.6,
-   "lectura_m": 9.47,
-   "cota_agua_km0_m": 71.15,
-   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
-   "px": [
-    2349,
-    2204
-   ]
-  },
-  {
-   "id": "escenario_record",
-   "tipo": "imagen",
-   "archivo": "escenarios/escenario_record.png",
-   "fecha": "2026-12-19",
-   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
-   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
-   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
-   "limites_4326": [
-    -58.09065,
-    -23.771217,
-    -56.02934,
-    -21.98942
-   ],
-   "srs": "EPSG:3857",
-   "movil": true,
-   "peso_kb": 14.2,
-   "lectura_m": 8.66,
-   "cota_agua_km0_m": 70.34,
-   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
-   "px": [
-    2349,
-    2204
-   ]
-  },
-  {
-   "id": "escenario_pronostico",
-   "tipo": "imagen",
-   "archivo": "escenarios/escenario_pronostico.png",
-   "fecha": "2026-12-19",
-   "fuente": "Calibracion propia regla de Concepcion <-> FABDEM V1-2 (Hilo 2)",
-   "licencia": "CC BY-NC-SA 4.0 (derivado de FABDEM)",
-   "atribucion": "Relieve: FABDEM V1-2 (Hawker et al. 2022, Univ. de Bristol / Fathom), CC BY-NC-SA 4.0",
-   "limites_4326": [
-    -58.09065,
-    -23.771217,
-    -56.02934,
-    -21.98942
-   ],
-   "srs": "EPSG:3857",
-   "movil": true,
-   "peso_kb": 14.5,
-   "lectura_m": 8.97,
-   "cota_agua_km0_m": 70.65,
-   "codificacion": "PNG indexado 1 bit: 1 = inundado (opaco), 0 = transparente; mismos px que alturas_90m",
-   "px": [
-    2349,
-    2204
-   ]
   },
   {
    "id": "relieve_90m",
@@ -1683,6 +1558,7 @@
  "hilos": [
   "agua",
   "calibracion",
+  "ciudad",
   "dem",
   "rgb",
   "vectores"
@@ -1693,60 +1569,585 @@
   "fuente": "DMH-DINAC"
  },
  "cero_calibrado": {
-  "valor_m": 61.68,
-  "error_m": 0.7,
-  "pendiente_m_km": 0.0296,
-  "fechas": [
-   "2026-12-01",
-   "2026-12-07",
-   "2026-12-12"
-  ],
-  "datum": "EGM2008 aprox. (FABDEM V1-2, heredado de Copernicus GLO-30). NO es MARPLA ni el cero oficial de la DMH",
-  "metodo": "Linea de agua de crecida (manual de referencia altimetrica, sec. 5 punto 4): borde de la mancha Sentinel conectada al rio, cotas FABDEM del lado tierra en terreno llano, mediana por tramos de 10 km y pendiente comun; cero = nivel en km 0 - lectura de Concepcion; promedio de fechas",
-  "fecha": "2026-12-19"
+  "valor_m": 63.74,
+  "error_m": 1.2,
+  "error_cero_m": 0.13,
+  "error_relieve_m": 1.12,
+  "pendiente_m_km": 0.0241,
+  "pasadas": 99,
+  "lectura_max_m": 6.24,
+  "datum": "EGM2008 (SWOT y FABDEM). NO es MARPLA ni el cero oficial de la DMH",
+  "metodo": "Altura del agua medida por el satelite SWOT (NASA) menos la lectura de la DMH; mediana de las pasadas",
+  "motor": "motor_cero.py v1.1",
+  "regla": "REGLA_CERO.md v1.1",
+  "fecha": "2026-12-22"
  },
- "escenarios": [
-  {
-   "id": "actual",
-   "lectura_m": 8.47,
-   "cota_agua_km0_m": 70.15,
-   "area_km2_aprox": 877.9,
-   "px_fuera_zona": 13,
-   "peso_kb": 14.0
+ "correccion_ciudad": {
+  "valor_m": -0.5,
+  "anillo": [
+   [
+    -57.458,
+    -23.39023
+   ],
+   [
+    -57.45673,
+    -23.38984
+   ],
+   [
+    -57.45547,
+    -23.39028
+   ],
+   [
+    -57.45438,
+    -23.39034
+   ],
+   [
+    -57.45203,
+    -23.3897
+   ],
+   [
+    -57.45133,
+    -23.38971
+   ],
+   [
+    -57.44941,
+    -23.38847
+   ],
+   [
+    -57.44843,
+    -23.3882
+   ],
+   [
+    -57.44717,
+    -23.38834
+   ],
+   [
+    -57.44645,
+    -23.38869
+   ],
+   [
+    -57.44478,
+    -23.38903
+   ],
+   [
+    -57.44478,
+    -23.38858
+   ],
+   [
+    -57.4453,
+    -23.38777
+   ],
+   [
+    -57.44531,
+    -23.38689
+   ],
+   [
+    -57.44486,
+    -23.3861
+   ],
+   [
+    -57.44419,
+    -23.38563
+   ],
+   [
+    -57.44385,
+    -23.38464
+   ],
+   [
+    -57.44315,
+    -23.38407
+   ],
+   [
+    -57.44194,
+    -23.38368
+   ],
+   [
+    -57.4412,
+    -23.38259
+   ],
+   [
+    -57.43995,
+    -23.3816
+   ],
+   [
+    -57.43898,
+    -23.38118
+   ],
+   [
+    -57.43805,
+    -23.38123
+   ],
+   [
+    -57.43737,
+    -23.38156
+   ],
+   [
+    -57.43543,
+    -23.38105
+   ],
+   [
+    -57.4347,
+    -23.38124
+   ],
+   [
+    -57.43404,
+    -23.38173
+   ],
+   [
+    -57.43211,
+    -23.38164
+   ],
+   [
+    -57.43093,
+    -23.38223
+   ],
+   [
+    -57.42932,
+    -23.38228
+   ],
+   [
+    -57.42829,
+    -23.38303
+   ],
+   [
+    -57.42801,
+    -23.3842
+   ],
+   [
+    -57.42622,
+    -23.38335
+   ],
+   [
+    -57.42577,
+    -23.38262
+   ],
+   [
+    -57.42517,
+    -23.38221
+   ],
+   [
+    -57.42375,
+    -23.38212
+   ],
+   [
+    -57.42273,
+    -23.38167
+   ],
+   [
+    -57.42187,
+    -23.38163
+   ],
+   [
+    -57.42102,
+    -23.38193
+   ],
+   [
+    -57.42018,
+    -23.38273
+   ],
+   [
+    -57.41901,
+    -23.3834
+   ],
+   [
+    -57.417,
+    -23.38379
+   ],
+   [
+    -57.41596,
+    -23.38465
+   ],
+   [
+    -57.4157,
+    -23.3855
+   ],
+   [
+    -57.41601,
+    -23.38651
+   ],
+   [
+    -57.41896,
+    -23.38888
+   ],
+   [
+    -57.41886,
+    -23.39535
+   ],
+   [
+    -57.41321,
+    -23.39685
+   ],
+   [
+    -57.41219,
+    -23.39782
+   ],
+   [
+    -57.41208,
+    -23.39884
+   ],
+   [
+    -57.413,
+    -23.40181
+   ],
+   [
+    -57.41386,
+    -23.40698
+   ],
+   [
+    -57.4146,
+    -23.40781
+   ],
+   [
+    -57.41552,
+    -23.40811
+   ],
+   [
+    -57.42114,
+    -23.40845
+   ],
+   [
+    -57.42487,
+    -23.40828
+   ],
+   [
+    -57.42615,
+    -23.40885
+   ],
+   [
+    -57.4264,
+    -23.41057
+   ],
+   [
+    -57.41948,
+    -23.41221
+   ],
+   [
+    -57.41415,
+    -23.41296
+   ],
+   [
+    -57.41356,
+    -23.41341
+   ],
+   [
+    -57.41317,
+    -23.41421
+   ],
+   [
+    -57.41323,
+    -23.41508
+   ],
+   [
+    -57.41366,
+    -23.41576
+   ],
+   [
+    -57.41293,
+    -23.41601
+   ],
+   [
+    -57.41238,
+    -23.4165
+   ],
+   [
+    -57.41207,
+    -23.41714
+   ],
+   [
+    -57.4121,
+    -23.41801
+   ],
+   [
+    -57.41258,
+    -23.41877
+   ],
+   [
+    -57.41354,
+    -23.41928
+   ],
+   [
+    -57.41446,
+    -23.41927
+   ],
+   [
+    -57.41585,
+    -23.41868
+   ],
+   [
+    -57.41758,
+    -23.42183
+   ],
+   [
+    -57.41917,
+    -23.42251
+   ],
+   [
+    -57.4202,
+    -23.4225
+   ],
+   [
+    -57.42052,
+    -23.42542
+   ],
+   [
+    -57.42083,
+    -23.4261
+   ],
+   [
+    -57.42036,
+    -23.42877
+   ],
+   [
+    -57.42061,
+    -23.42978
+   ],
+   [
+    -57.4214,
+    -23.43051
+   ],
+   [
+    -57.42222,
+    -23.43188
+   ],
+   [
+    -57.42302,
+    -23.43238
+   ],
+   [
+    -57.42391,
+    -23.4325
+   ],
+   [
+    -57.42756,
+    -23.43197
+   ],
+   [
+    -57.42826,
+    -23.43216
+   ],
+   [
+    -57.42819,
+    -23.43521
+   ],
+   [
+    -57.42859,
+    -23.43603
+   ],
+   [
+    -57.4292,
+    -23.43649
+   ],
+   [
+    -57.43014,
+    -23.4367
+   ],
+   [
+    -57.43147,
+    -23.43653
+   ],
+   [
+    -57.43246,
+    -23.4358
+   ],
+   [
+    -57.43287,
+    -23.43439
+   ],
+   [
+    -57.43469,
+    -23.43458
+   ],
+   [
+    -57.43572,
+    -23.43418
+   ],
+   [
+    -57.43719,
+    -23.43219
+   ],
+   [
+    -57.43735,
+    -23.43123
+   ],
+   [
+    -57.44128,
+    -23.42869
+   ],
+   [
+    -57.44181,
+    -23.42786
+   ],
+   [
+    -57.44181,
+    -23.42687
+   ],
+   [
+    -57.44513,
+    -23.42441
+   ],
+   [
+    -57.44569,
+    -23.42344
+   ],
+   [
+    -57.44683,
+    -23.42345
+   ],
+   [
+    -57.44778,
+    -23.42297
+   ],
+   [
+    -57.44977,
+    -23.42035
+   ],
+   [
+    -57.45054,
+    -23.41822
+   ],
+   [
+    -57.45043,
+    -23.41666
+   ],
+   [
+    -57.45147,
+    -23.41563
+   ],
+   [
+    -57.45328,
+    -23.41125
+   ],
+   [
+    -57.45332,
+    -23.41028
+   ],
+   [
+    -57.45379,
+    -23.40949
+   ],
+   [
+    -57.45455,
+    -23.40887
+   ],
+   [
+    -57.45483,
+    -23.40824
+   ],
+   [
+    -57.45487,
+    -23.40677
+   ],
+   [
+    -57.45467,
+    -23.40611
+   ],
+   [
+    -57.45382,
+    -23.40532
+   ],
+   [
+    -57.45285,
+    -23.40503
+   ],
+   [
+    -57.45318,
+    -23.40368
+   ],
+   [
+    -57.45294,
+    -23.40218
+   ],
+   [
+    -57.45308,
+    -23.40114
+   ],
+   [
+    -57.45349,
+    -23.39992
+   ],
+   [
+    -57.45505,
+    -23.39735
+   ],
+   [
+    -57.45724,
+    -23.39529
+   ],
+   [
+    -57.45853,
+    -23.39322
+   ],
+   [
+    -57.45878,
+    -23.39136
+   ],
+   [
+    -57.458,
+    -23.39023
+   ]
+  ],
+  "motor": "motor_ciudad.py v1.0",
+  "regla": "REGLA_CIUDAD.md v1.0",
+  "fecha": "2026-12-22",
+  "cero_usado_m": 63.74,
+  "controles": {
+   "observado_30m": [
+    3,
+    8,
+    9
+   ],
+   "pronostico_30m": [
+    2,
+    6,
+    16
+   ],
+   "observado_90m": [
+    3,
+    8,
+    9
+   ],
+   "pronostico_90m": [
+    2,
+    8,
+    16
+   ]
   },
-  {
-   "id": "mas050",
-   "lectura_m": 8.97,
-   "cota_agua_km0_m": 70.65,
-   "area_km2_aprox": 1007.8,
-   "px_fuera_zona": 13,
-   "peso_kb": 14.5
+  "fuente_zona": "Calles de OpenStreetMap (ODbL)"
+ },
+ "fuente_dem": "FABDEM V1-2",
+ "datum_vertical": "EGM2008 aprox. (FABDEM, heredado de Copernicus GLO-30)",
+ "km_base_canal_b": -100,
+ "pendiente_rio_cm_km": {
+  "vallemi_concepcion": {
+   "km": [
+    0,
+    213.2
+   ],
+   "cota_concepcion": 66.5,
+   "cota_vallemi": 70.0,
+   "cm_km_extremos": 1.64,
+   "cm_km_ajuste_perfil": 1.29,
+   "cm_km_ajuste_crudo": 1.29
   },
-  {
-   "id": "mas100",
-   "lectura_m": 9.47,
-   "cota_agua_km0_m": 71.15,
-   "area_km2_aprox": 1126.0,
-   "px_fuera_zona": 23,
-   "peso_kb": 14.6
+  "aguas_abajo": {
+   "km": [
+    -54,
+    0
+   ],
+   "cota_extremo": 65.0,
+   "cm_km_extremos": 2.78,
+   "cm_km_ajuste_perfil": 2.94,
+   "cm_km_ajuste_crudo": 2.94
   },
-  {
-   "id": "record",
-   "lectura_m": 8.66,
-   "cota_agua_km0_m": 70.34,
-   "area_km2_aprox": 926.3,
-   "px_fuera_zona": 13,
-   "peso_kb": 14.2
+  "todo": {
+   "km": [
+    -54,
+    237
+   ],
+   "cm_km_ajuste_perfil": 1.71
   },
-  {
-   "id": "pronostico",
-   "lectura_m": 8.97,
-   "cota_agua_km0_m": 70.65,
-   "area_km2_aprox": 1007.8,
-   "px_fuera_zona": 13,
-   "peso_kb": 14.5
-  }
- ],
+  "nota": "el agua de FABDEM viene aplanada en escalones de 0,5 m (edicion de agua de Copernicus GLO-30, tomas 2011-2015): pendiente orientativa"
+ },
  "lecturas": [
   {
    "fecha": "2026-08-01",
@@ -5163,44 +5564,10 @@
    "fuente": "DMH-DINAC"
   }
  ],
- "fuente_dem": "FABDEM V1-2",
- "datum_vertical": "EGM2008 aprox. (FABDEM, heredado de Copernicus GLO-30)",
- "km_base_canal_b": -100,
- "pendiente_rio_cm_km": {
-  "vallemi_concepcion": {
-   "km": [
-    0,
-    213.2
-   ],
-   "cota_concepcion": 66.5,
-   "cota_vallemi": 70.0,
-   "cm_km_extremos": 1.64,
-   "cm_km_ajuste_perfil": 1.29,
-   "cm_km_ajuste_crudo": 1.29
-  },
-  "aguas_abajo": {
-   "km": [
-    -54,
-    0
-   ],
-   "cota_extremo": 65.0,
-   "cm_km_extremos": 2.78,
-   "cm_km_ajuste_perfil": 2.94,
-   "cm_km_ajuste_crudo": 2.94
-  },
-  "todo": {
-   "km": [
-    -54,
-    237
-   ],
-   "cm_km_ajuste_perfil": 1.71
-  },
-  "nota": "el agua de FABDEM viene aplanada en escalones de 0,5 m (edicion de agua de Copernicus GLO-30, tomas 2011-2015): pendiente orientativa"
- },
  "fecha_datos": "2026-12-19",
  "autoria": {
   "autor": "Raúl Carrillo · RuralisData",
   "derechos": "© 2026 RAÚL CARRILLO V. · RuralisData. Todos los derechos reservados.",
-  "huella": "RCV-CRECIDA-PUBLICA-0.6.0-20261222"
+  "huella": "RCV-CRECIDA-PUBLICA-0.7.1-20261222"
  }
 }
