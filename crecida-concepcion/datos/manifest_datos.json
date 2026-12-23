@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T08:40:24",
+ "generado": "2026-12-23T19:34:38",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -5590,8 +5590,8 @@
  ],
  "fecha_datos": "2026-12-19",
  "autoria": {
-  "autor": "Raúl Carrillo · RuralisData",
-  "derechos": "© 2026 RAÚL CARRILLO V. · RuralisData. Todos los derechos reservados.",
-  "huella": "RCV-CRECIDA-PUBLICA-0.7.1-20261223"
+  "autor": "Raúl Carrillo · Agrokuaa",
+  "derechos": "© 2026 RAÚL CARRILLO V. · Agrokuaa. Todos los derechos reservados.",
+  "huella": "RCV-CRECIDA-PUBLICA-0.8.0-20261223"
  }
 }
