@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T12:57:38",
+ "generado": "2026-12-25T12:56:17",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -542,14 +542,41 @@
    "umbral_db": -12.7
   },
   {
+   "id": "agua_20261224_s1",
+   "tipo": "geojson",
+   "archivo": "agua/20261224_agua_s1.geojson",
+   "fecha": "2026-12-24",
+   "fuente": "Copernicus Sentinel-1 RTC (ESA)",
+   "licencia": "Copernicus (libre, con atribucion)",
+   "atribucion": "Agua: Copernicus Sentinel-1 (ESA), via Microsoft Planetary Computer",
+   "limites_4326": [
+    -58.09065,
+    -23.77062,
+    -56.02987,
+    -21.98942
+   ],
+   "srs": "EPSG:4326",
+   "movil": false,
+   "peso_kb": 2914.6,
+   "sensor": "s1",
+   "lectura_concepcion_m": 9.69,
+   "area_agua_km2": 1002.08,
+   "area_conectada_km2": 841.53,
+   "cobertura_pct": 66.4,
+   "eje_rio_visto_pct": 96.9,
+   "cobertura_archivo": "agua/20261224_cobertura_s1.geojson",
+   "orbita": 141,
+   "umbral_db": -13.4
+  },
+  {
    "id": "agua_mosaico_s1",
    "tipo": "geojson",
    "archivo": "agua/mosaico_s1.geojson",
-   "fecha": "2026-12-19",
+   "fecha": "2026-12-24",
    "mosaico": true,
    "fechas": [
-    "2026-12-19",
-    "2026-12-12"
+    "2026-12-24",
+    "2026-12-19"
    ],
    "fuente": "Copernicus Sentinel-1 RTC (ESA)",
    "licencia": "Copernicus (libre, con atribucion)",
@@ -562,9 +589,9 @@
    ],
    "srs": "EPSG:4326",
    "movil": true,
-   "peso_kb": 3306.9,
+   "peso_kb": 3355.4,
    "sensor": "s1",
-   "lectura_concepcion_m": 8.68,
+   "lectura_concepcion_m": 9.69,
    "cobertura_archivo": "agua/mosaico_s1_partes.geojson",
    "regla": "para cada lugar, la pasada de radar mas reciente que lo vio (hasta 13 dias antes de la ultima)"
   },
@@ -1564,8 +1591,8 @@
   "vectores"
  ],
  "lectura_concepcion_ultima": {
-  "fecha": "2026-12-24",
-  "lectura_m": 9.69,
+  "fecha": "2026-12-25",
+  "lectura_m": 9.7,
   "fuente": "DMH-DINAC"
  },
  "cero_calibrado": {
@@ -5610,12 +5637,36 @@
    "estacion": "Vallemi",
    "lectura_m": 7.82,
    "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-25",
+   "estacion": "Asuncion",
+   "lectura_m": 9.01,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-25",
+   "estacion": "Concepcion",
+   "lectura_m": 9.7,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-25",
+   "estacion": "Rosario",
+   "lectura_m": 9.14,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-25",
+   "estacion": "Vallemi",
+   "lectura_m": 7.79,
+   "fuente": "DMH-DINAC"
   }
  ],
- "fecha_datos": "2026-12-19",
+ "fecha_datos": "2026-12-24",
  "autoria": {
   "autor": "Raúl Carrillo · Agrokuaa",
   "derechos": "© 2026 RAÚL CARRILLO V. · Agrokuaa. Todos los derechos reservados.",
-  "huella": "RCV-CRECIDA-PUBLICA-0.8.0-20261224"
+  "huella": "RCV-CRECIDA-PUBLICA-0.8.0-20261225"
  }
 }
