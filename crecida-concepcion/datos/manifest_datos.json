@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T12:56:17",
+ "generado": "2026-12-26T10:33:51",
  "capas": [
   {
    "id": "agua_20260826_s1",
@@ -1591,8 +1591,8 @@
   "vectores"
  ],
  "lectura_concepcion_ultima": {
-  "fecha": "2026-12-25",
-  "lectura_m": 9.7,
+  "fecha": "2026-12-26",
+  "lectura_m": 9.69,
   "fuente": "DMH-DINAC"
  },
  "cero_calibrado": {
@@ -5661,12 +5661,36 @@
    "estacion": "Vallemi",
    "lectura_m": 7.79,
    "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-26",
+   "estacion": "Asuncion",
+   "lectura_m": 9.09,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-26",
+   "estacion": "Concepcion",
+   "lectura_m": 9.69,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-26",
+   "estacion": "Rosario",
+   "lectura_m": 9.18,
+   "fuente": "DMH-DINAC"
+  },
+  {
+   "fecha": "2026-12-26",
+   "estacion": "Vallemi",
+   "lectura_m": 7.74,
+   "fuente": "DMH-DINAC"
   }
  ],
  "fecha_datos": "2026-12-24",
  "autoria": {
   "autor": "Raúl Carrillo · Agrokuaa",
   "derechos": "© 2026 RAÚL CARRILLO V. · Agrokuaa. Todos los derechos reservados.",
-  "huella": "RCV-CRECIDA-PUBLICA-0.8.0-20261225"
+  "huella": "RCV-CRECIDA-PUBLICA-0.8.0-20261226"
  }
 }
